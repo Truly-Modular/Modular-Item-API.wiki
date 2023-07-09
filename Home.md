@@ -14,5 +14,5 @@ This Wiki is split in 3 Parts:
 ## Properties
 - Properties are responsible for providing modules with effects, statistics, and other attributes.
 - The API includes an extensive selection of properties.
-- Full list of properties can be found [here](link-to-properties-list).
+- Full list of properties can be found [here](https://github.com/Truly-Modular/Modular-Item-API/wiki/Property-List).
 - Each property has its own way of handling JSON components.
