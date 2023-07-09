@@ -45,4 +45,4 @@
    - `operation` : This is the Operation used. allowed values are `+`,`*`,`**`. this is required   
    - `slot` : The slot in witch the attribute should be active. this is required   
    - `uuid` : the UUID of the attribute. Same UUID without `seperateOnItem = true' will be merged into a single add on the Item this is optional
-   - `seperateOnItem' : a Boolean value, defaults to false. if set to true this Entry will be listed seperatly on the Item
+   - `seperateOnItem` : a Boolean value, defaults to false. if set to true this Entry will be listed seperatly on the Item
