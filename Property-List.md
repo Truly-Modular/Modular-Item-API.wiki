@@ -53,10 +53,10 @@
   - This is a property that allows you to apply potion effects during certain events. (Eg. when you attack something with a modular item that has this module)
   - It is a JSON array of individual properties.
   - Each entry can have the following values:
-    * (_mandatory_) `event`: (JSON text string) The name of the event to apply the potion effects during. See [NOT YET CREATED - the application events]. This property supports all ability events as well as the `hurt` event.
+    * (_mandatory_) `event`: (JSON text string) The name of the event to apply the potion effects during. See [Application Events](Application-Events). This property supports all ability events as well as the `hurt` event.
     * (_mandatory_) `target`: (JSON text string) The target to apply the effect to. This only matters in `hurt` events. Set to `target` to apply to the entity you're attacking, or set to `this` to apply to yourself when getting attacked. For ability events, always set this to `this`.
-    * (_mandatory_) `duration`: ([Complex Number](https://github.com/Truly-Modular/Modular-Item-API/wiki/Complex-Number)) The duration of the effect to apply.
-    * (_mandatory_) `amplifier`: ([Complex Number](https://github.com/Truly-Modular/Modular-Item-API/wiki/Complex-Number)) The amplifier/level of the effect to apply.
+    * (_mandatory_) `duration`: ([Complex Number](Complex-Number)) The duration of the effect to apply.
+    * (_mandatory_) `amplifier`: ([Complex Number](Complex-Number)) The amplifier/level of the effect to apply.
     * (_mandatory_) `effect`: (JSON text string) The potion effect to apply. This is the text identifier of the effect, so make sure you don't have typos.
     * (_optional_ <default: false>) `ambient`: (JSON boolean) Whether the effect to apply should be ambient. (Iirc this adds the blue outline to the effect display, like beacon effects)
     * (_optional_ <default: true>) `visible`: (JSON boolean) Whether this effect is visible. (Iirc this determines whether particles should be shown or not)
@@ -64,5 +64,5 @@
     * (_optional_ <default: none>) `predicate`: (JSON text string) The id/location of a [loot predicate](https://minecraft.fandom.com/wiki/Predicate) that is required to apply this effect. You have access to the `this` entity(the entity the effect will be applied to), `origin`(position of the entity), the `killer`(attacking entity), and `direct_killer`(directly attacking entity, eg. the arrow that hit you).
     * (_optional_ <default: none>) `ability`: (JSON object/map) An individual property that defines a condition for applying the effect specifically for ability event application. You can define the following values:
       * (_optional_ <default: none>) `name`: (JSON text string) The name of the ability to apply this effect during. By default, all abilities are allowed, but by defining this field you can force one specific ability.
-      * (_optional_ <default: none>) `useTime`: ([Integer Range](https://github.com/Truly-Modular/Modular-Item-API/wiki/Number-Range)) The range of use time ticks where this effect can be applied. Use this to force users to hold down for a specific amount time.
+      * (_optional_ <default: none>) `useTime`: ([Integer Range](Number-Range)) The range of use time ticks where this effect can be applied. Use this to force users to hold down for a specific amount time.
   - Example: TODO
