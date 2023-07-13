@@ -78,7 +78,7 @@
   * (_optional_ <default: target>) `target`: (JSON text string) The target to grab the property from. This only matters for the `hurt` events. If set to `this`, the sound will play when you are hit and are holding the item with this property. If set to `target`, the sound will play when you attack a creature with the item that has this property. (You can also use other aliases in place of `this` and `target`. `this` aliases: `alternate`, `victim`. Any other value will automatically point to `target`.)
 - Example:
 ```json
-"playSound": [
+"playSounds": [
         {
             "event": "hurt.after",
             "target": "attacker",
