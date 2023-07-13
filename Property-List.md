@@ -64,5 +64,5 @@
     * (_optional_ <default: none>) `predicate`: (JSON text string) The id/location of a [loot predicate](https://minecraft.fandom.com/wiki/Predicate) that is required to apply this effect. You have access to the `this` entity(the entity the effect will be applied to), `origin`(position of the entity), the `killer`(attacking entity), and `direct_killer`(directly attacking entity, eg. the arrow that hit you).
     * (_optional_ <default: none>) `ability`: (JSON object/map) An individual property that defines a condition for applying the effect specifically for ability event application. You can define the following values:
       * (_optional_ <default: none>) `name`: (JSON text string) The name of the ability to apply this effect during. By default, all abilities are allowed, but by defining this field you can force one specific ability.
-      * (_optional_ <default: none>) `useTime`: ([INTEGER RANGE NYD]) The range of use time ticks where this effect can be applied. Use this to force users to hold down for a specific amount time.
+      * (_optional_ <default: none>) `useTime`: ([Integer Range](https://github.com/Truly-Modular/Modular-Item-API/wiki/Number-Range)) The range of use time ticks where this effect can be applied. Use this to force users to hold down for a specific amount time.
   - Example: TODO
