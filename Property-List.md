@@ -54,7 +54,7 @@
   - It is a JSON array of individual properties.
   - Each entry can have the following values:
     * (_mandatory_) `event`: (JSON text string) The name of the event to apply the potion effects during. See [NOT YET CREATED - the application events]. This property supports all ability events as well as the `hurt` event.
-    * (_mandatory_) `target`: (JSON text string) The target to apply the effect to. This only matters in `hurt` events. Set to `target` to apply to the entity you're attacking, or set to `this` to apply to yourself when getting attacked.
+    * (_mandatory_) `target`: (JSON text string) The target to apply the effect to. This only matters in `hurt` events. Set to `target` to apply to the entity you're attacking, or set to `this` to apply to yourself when getting attacked. For ability events, always set this to `this`.
     * (_mandatory_) `duration`: ([Complex Number](https://github.com/Truly-Modular/Modular-Item-API/wiki/Complex-Number)) The duration of the effect to apply.
     * (_mandatory_) `amplifier`: ([Complex Number](https://github.com/Truly-Modular/Modular-Item-API/wiki/Complex-Number)) The amplifier/level of the effect to apply.
     * (_mandatory_) `effect`: (JSON text string) The potion effect to apply. This is the text identifier of the effect, so make sure you don't have typos.
