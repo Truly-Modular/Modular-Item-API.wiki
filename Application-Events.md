@@ -4,7 +4,7 @@ Every period(.), underscore(_), and hyphon(-) in event keys are interchangeable.
 
 ## Hurt
 **Key**: `hurt`
-The hurt event fires when an entity takes damage. This is typically used for attack detection, as is the case for the [Potion Effect Property](https://github.com/Truly-Modular/Modular-Item-API/wiki/Property-List#potion-effect-property).
+The hurt event fires when an entity takes damage. This is typically used for attack detection, as is the case for the [Potion Effect Property](Property-List#potion-effect-property).
 
 ## After Hurt
 **Key**: `hurt.after` -
