@@ -1,4 +1,4 @@
-# Complex numbers 
+# Complex Numbers 
  - complex numbers allow for resolving of complex math equations like sin or log
  - allows for referncing of material related stats via [material.JSONKEY]
 
