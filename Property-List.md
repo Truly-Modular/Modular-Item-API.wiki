@@ -76,7 +76,8 @@
   * (_optional_ <default: 1>) `volume`: (JSON number) The volume of the sound.
   * (_mandatory_) `event`: ([Application Event key/id](Application-Events)) The key of the event to play this sound during. This property supports all ability events, all drop events, as well as both hurt events.
   * (_optional_ <default: target>) `target`: (JSON text string) The target to grab the property from. This only matters for the `hurt` events. If set to `this`, the sound will play when you are hit and are holding the item with this property. If set to `target`, the sound will play when you attack a creature with the item that has this property. (You can also use other aliases in place of `this` and `target`. `this` aliases: `alternate`, `victim`. Any other value will automatically point to `target`.)
-- Example: ```json
+- Example:
+```json
 "playSound": [
         {
             "event": "hurt.after",
