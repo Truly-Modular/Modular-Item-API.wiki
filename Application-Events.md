@@ -28,27 +28,27 @@ Fires when an entity enters a new chunk.
 
 ## Ability Start
 **Key**: `ability.start` -
-Fires when you start using(start holding down right-click, in most cases) a modular item's [Ability](<page that doesn't exist yet>).
+Fires when you start using(start holding down right-click, in most cases) a modular item's [Ability](Abilities).
 
 ## Ability Tick
 **Key**: `ability.tick` -
-Fires every tick you're using(holding down right-click) a modular item's [Ability](<page that doesn't exist yet>).
+Fires every tick you're using(holding down right-click) a modular item's [Ability](Abilities).
 
 ## Ability Stop
 **Key**: `ability.stop` -
-Fires when you stop using(stop holding down right-click or you change slots/drop the item) a modular item's [Ability](<page that doesn't exist yet>).
+Fires when you stop using(stop holding down right-click or you change slots/drop the item) a modular item's [Ability](Abilities).
 
 ## Ability Stop Using
 **Key**: `ability.stop.using` -
-Fires when you stop using(stop holding down right-click) a modular item's [Ability](<page that doesn't exist yet>).
+Fires when you stop using(stop holding down right-click) a modular item's [Ability](Abilities).
 
 ## Ability Stop Holding
 **Key**: `ability.stop.holding` -
-Fires when you stop holding(change slots or drop the item) a modular item's [Ability](<page that doesn't exist yet>).
+Fires when you stop holding(change slots or drop the item) a modular item's [Ability](Abilities).
 
 ## Ability Finish
 **Key**: `ability.finish` -
-Fires when the use time for a modular item's [Ability](<page that doesn't exist yet>) reaches its maximum value.
+Fires when the use time for a modular item's [Ability](Abilities) reaches its maximum value.
 
 ## Ability End
 **Key**: `ability.end` -
