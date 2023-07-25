@@ -1,10 +1,3 @@
-### Ability Property 
-  - [java](https://github.com/Truly-Modular/Modular-Item-API/blob/main/common/src/main/java/smartin/miapi/modules/properties/AbilityProperty.java)
-  - Key: `abilities`
-  - The Ability property is a JSON array.
-  - It is interpreted as a priority list of potential abilities.
-  - Abilities determine the right-click behavior of items.
-
 ### Allowed Material Property 
   - [java](https://github.com/Truly-Modular/Modular-Item-API/blob/main/common/src/main/java/smartin/miapi/modules/properties/AllowedMaterial.java)
   - Key: `allowedMaterial`
@@ -40,6 +33,14 @@
     * `slot` : The slot in witch the attribute should be active. this is required   
     * `uuid` : the UUID of the attribute. Same UUID without `seperateOnItem = true' will be merged into a single add on the Item this is optional
     * `seperateOnItem` : a Boolean value, defaults to false. if set to true this Entry will be listed seperatly on the Item
+
+### Crafting Condition Property Property 
+  - [java](https://github.com/Truly-Modular/Modular-Item-API/blob/main/common/src/main/java/smartin/miapi/modules/properties/CraftingConditionProperty.java)
+  - Key: `crafting_condition`
+  - this property contains 3 Conditions:
+      * (_optional_ <default: none>) `visible`: ([Condition](Condition)) if this module should be showen in the Crafting UI
+      * (_optional_ <default: none>) `craftable`: ([Condition](Condition)) if this module should be clickAble in the Crafting UI
+      * (_optional_ <default: none>) `on_craft`: ([Condition](Condition)) if this module should be Craftable in the Crafting UI
 
 ### Potion Effect Property
   - [java](https://github.com/Truly-Modular/Modular-Item-API/blob/main/common/src/main/java/smartin/miapi/modules/properties/PotionEffectProperty.java)
