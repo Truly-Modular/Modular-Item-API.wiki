@@ -22,12 +22,6 @@
   - the JSON key allowedMaterials is a List of allowed material keys/material group names.
   - the Cost key is a number and describes how much of that material is needed.
 
-### Allowed Slots Property 
-  - [java](https://github.com/Truly-Modular/Modular-Item-API/blob/main/common/src/main/java/smartin/miapi/modules/properties/AllowedSlots.java)
-  - Key: `allowedInSlots`
-  - This Property is a JSON array
-  - This is a List of Strings that Modules' Slots can allow for
-
 ### Armor Penetration Property 
   - [java](https://github.com/Truly-Modular/Modular-Item-API/blob/main/common/src/main/java/smartin/miapi/modules/properties/ArmorPenProperty.java)
   - Key: `armor_pen`
