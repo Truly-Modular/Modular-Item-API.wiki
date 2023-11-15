@@ -1,3 +1,19 @@
+Default Property Types:
+# Double Property
+  - Double Properties consist of a complex number. They have the full capabilities like a Attribute has
+  - allowed jsons include 
+    - `"propertyKey":5`
+    - `"propertyKey":"5"`
+    - `"propertyKey":"5*20*[material.density]"`
+    - `"propertyKey":{
+                "operation": "**",
+                "value": "0.5"
+            }`
+    - `"propertyKey":true` -> this is equivalent to 1
+  - They are resolved like attributes, so first everything gets added, then all multipliers with "*" as Operation are added together, then all Multipliers with "**" are used to multiply the result.
+# Boolean Property
+  - behaves like a double Property, it is considered true if the total value is above 0
+
 ### Allowed Material Property 
   - [java](https://github.com/Truly-Modular/Modular-Item-API/blob/main/common/src/main/java/smartin/miapi/modules/properties/AllowedMaterial.java)
   - Key: `allowedMaterial`
@@ -15,11 +31,71 @@
   - the JSON key allowedMaterials is a List of allowed material keys/material group names.
   - the Cost key is a number and describes how much of that material is needed.
 
+### Airdrag Property 
+  - [java](https://github.com/Truly-Modular/Modular-Item-API/blob/main/common/src/main/java/smartin/miapi/modules/properties/AirDragProperty.java)
+  - Key: `air_drag`
+  - This Property is a [Double Property](https://github.com/Truly-Modular/Modular-Item-API/wiki/Property-List/_edit#double-property)
+  - This Property scales how fast a Projectile looses Speed in air, needs to be between 0 and 1, values above 1 dont lose any speed.
+
 ### Armor Penetration Property 
   - [java](https://github.com/Truly-Modular/Modular-Item-API/blob/main/common/src/main/java/smartin/miapi/modules/properties/ArmorPenProperty.java)
   - Key: `armor_pen`
-  - This Property is a [complex Number](https://github.com/Truly-Modular/Modular-Item-API/wiki/Complex-Number)
+  - This Property is a [Double Property](https://github.com/Truly-Modular/Modular-Item-API/wiki/Property-List/_edit#double-property)
   - This Property is ingame scaled with a limited growth function so high values don't get ridiculous.
+
+### Arrow Property 
+  - [java](https://github.com/Truly-Modular/Modular-Item-API/blob/main/common/src/main/java/smartin/miapi/modules/properties/ArrowProperty.java)
+  - Key: `is_arrow`
+  - This Property is a [Boolean Property](https://github.com/Truly-Modular/Modular-Item-API/wiki/Property-List/_edit#boolean-property)
+  - This Property determines if a Projectile is internally treated like an arrow or thrown Item, this changes some damage calculations
+
+### Snow Walk Property 
+  - [java](https://github.com/Truly-Modular/Modular-Item-API/blob/main/common/src/main/java/smartin/miapi/modules/properties/CanWalkOnSnow.java)
+  - Key: `canWalkOnSnow`
+  - This Property is a [Boolean Property](https://github.com/Truly-Modular/Modular-Item-API/wiki/Property-List/_edit#boolean-property)
+  - if set to true and on Boots the player can walk over powdered snow like if hes wearing leather boots
+
+
+### Channeling Property 
+  - [java](https://github.com/Truly-Modular/Modular-Item-API/blob/main/common/src/main/java/smartin/miapi/modules/properties/ChannelingProperty.java)
+  - Key: `channeling`
+  - This Property is a [Boolean Property](https://github.com/Truly-Modular/Modular-Item-API/wiki/Property-List/_edit#boolean-property)
+  - If true lets Projectiles summon lightning on Impact like if it was enchanted with Channeling
+
+### Cryo Property 
+  - [java](https://github.com/Truly-Modular/Modular-Item-API/blob/main/common/src/main/java/smartin/miapi/modules/properties/CryoProperty.java)
+  - Key: `cryo`
+  - This Property is a [Double Property](https://github.com/Truly-Modular/Modular-Item-API/wiki/Property-List/_edit#double-property)
+  - This Property applies Cryo on ArrowHit if it is on the arrow. The higher the value, the longer and higher the applied Cryo effect is.  
+For details check the Java implementation
+
+### Display Name Property 
+  - [java](https://github.com/Truly-Modular/Modular-Item-API/blob/main/common/src/main/java/smartin/miapi/modules/properties/DisplayNameProperty.java)
+  - Key: `displayName`
+  - This Property is a simple String containing the Language key for the Items Displayname
+
+
+### Durability Property 
+  - [java](https://github.com/Truly-Modular/Modular-Item-API/blob/main/common/src/main/java/smartin/miapi/modules/properties/DurabilityProperty.java)
+  - Key: `cryo`
+  - This Property is a [Double Property](https://github.com/Truly-Modular/Modular-Item-API/wiki/Property-List/_edit#double-property)
+  - This Property determines the total Durability of the Item
+
+### Enchantments Property 
+  - [java](https://github.com/Truly-Modular/Modular-Item-API/blob/main/common/src/main/java/smartin/miapi/modules/properties/EnchantmentProperty.java)
+  - Key: `enchantments`
+  - This Property contains an allowList and denyList of Enchantments, check the Java Implementations or example Modules for details
+
+### Enderpearl Property 
+  - [java](https://github.com/Truly-Modular/Modular-Item-API/blob/main/common/src/main/java/smartin/miapi/modules/properties/EnderpearlProperty.java)
+  - Key: `is_enderpearlg`
+  - This Property is a [Boolean Property](https://github.com/Truly-Modular/Modular-Item-API/wiki/Property-List/_edit#boolean-property)
+  - If true lets Projectiles behaves like an Enderpearl on impact, teleporting the player
+
+### EquipmentSlot Property 
+  - [java](https://github.com/Truly-Modular/Modular-Item-API/blob/main/common/src/main/java/smartin/miapi/modules/properties/EquipmentSlotProperty.java)
+  - Key: `equipmentSlot`
+  - This Property allows for a String for the prefered equipment slot, this is a bit wonky due to minecrafts behaviour sometimes, it is recommnended to stick to the slots the Itemclass behind the Id is registered for.
 
 ### Attribute Property
   - [java](https://github.com/Truly-Modular/Modular-Item-API/blob/main/common/src/main/java/smartin/miapi/modules/properties/AttributeProperty.java)
