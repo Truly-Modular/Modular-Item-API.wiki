@@ -1,12 +1,5 @@
 These Properties either scale or directly influence right click abilities
 
-### Ability Property 
-  - [java](https://github.com/Truly-Modular/Modular-Item-API/blob/main/common/src/main/java/smartin/miapi/modules/properties/AbilityProperty.java)
-  - Key: `abilities`
-  - The Ability property is a JSON array.
-  - It is interpreted as a priority list of potential abilities.
-  - Abilities determine the right-click behavior of items.
-
 ### Block Ability Property 
   - [java](https://github.com/Truly-Modular/Modular-Item-API/blob/main/common/src/main/java/smartin/miapi/modules/properties/BlockProperty.java)
   - Key: `blocking`
