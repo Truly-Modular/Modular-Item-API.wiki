@@ -5,7 +5,7 @@ This Wiki is split in 3 Parts:
 - The API does not include any pre-built modules.
 - Modules are not included within the API itself, but instead are outsourced to the addons to add.
 - Modules need to be added to data/miapi/modules/anyPathOrNameFromHere.json
-- Examples of modules can be found [here](https://github.com/Truly-Modular/Arsenal/tree/master/common/src/main/resources).
+- Examples of modules can be found [here](https://github.com/Truly-Modular/Arsenal/tree/master/common/src/main/resources/data/miapi/modules).
 
 ## Materials
 - The API offers a diverse range of materials.
