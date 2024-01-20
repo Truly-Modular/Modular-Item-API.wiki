@@ -1,6 +1,10 @@
 # Conditions  
   
 Conditions allow in a simple way to create complex conditions for certain things to apply  
+
+A common use is that ANY json loaded by truly modular supports loading conditions
+the key "load_condition"://actual condition object
+can be used in any json, this can make files [conditional on other mods](https://github.com/Truly-Modular/Modular-Item-API/wiki/Conditions/_edit#mod_loaded)
   
 ## Default Structure  
 `{  
