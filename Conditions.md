@@ -9,10 +9,10 @@ Conditions allow in a simple way to create complex conditions for certain things
   
 ## Types  
   
-# true  
+### true  
 This condition is always True no matter what  
   
-# not  
+### not  
 This condition negates a subcondition  
 Example:  
 `{  
@@ -21,7 +21,7 @@ Example:
                         "type": "true"  
                     }  
                 }`  
-# and  
+### and  
 This condition has the sub element "conditions" witch are a list of any number of conditions. if ALL are true this is conisdered true  
 Example:  
 `{
@@ -38,7 +38,7 @@ Example:
                 }
             ]
         }`  
-# or  
+### or  
 This condition has the sub element "conditions" witch are a list of any number of conditions. if at least one is true this is conisdered true  
 Example:  
 `{
@@ -57,7 +57,7 @@ Example:
         }`  
 ## Module Specific Conditions
 These conditions only are able to return true if used in relation to modules
-# parent
+### parent
 Parent Conditions shift the Condition Context to the parent module if applicable, if no parent module is there this is considered false
 Example:  
 `{
@@ -69,7 +69,7 @@ Example:
                     }
                 }
         }`
-# child
+### child
 Child Conditions shift the Condition Context to the child module if applicable, if no child module is there this is considered false
 It is tested on all children and as long as one does return true this is considered true
 Example:  
@@ -82,7 +82,7 @@ Example:
                     }
                 }
         }`
-# otherModule
+### otherModule
 This Condition shifts the context to all modules on the Item, if the subCondition is true for at least one module this is considered true
 Example:  
 `{
@@ -95,21 +95,21 @@ Example:
                 }
         }`
 
-# module
+### module
 This Condition tests if the current module has a certain ID, it is best used with some of the conditions above
 Example:  
 `{
             "type": "otherModule",
             "module": "blade_sword"
         }`
-# material
+### material
 This Condition tests if the current module has a certain material, it is best used with some of the conditions above
 Example:  
 `{
             "type": "material",
             "material": "iron"
         }`
-# tag
+### tag
 This Condition tests if the current module has a certain tag, module-tags are used to simply identify groups of related modules like blades or handles
 Example:  
 `{
@@ -118,7 +118,7 @@ Example:
         }`
 
 ##Other Types
-# advancement
+### advancement
 This Condition tests if the current assosiated Player has a certain advancement
 to find the correct Ids the /advancement command is very usefull
 Example:  
@@ -126,7 +126,7 @@ Example:
         "type": "advancement",
         "advancement": "minecraft:story/enter_the_nether"
     }`
-# mod_loaded
+### mod_loaded
 This Condition tests another mod is loaded. this is usually used as a loadCondition for optional jsons
 as mod the mod ID of the other mod is used
 Example:  
