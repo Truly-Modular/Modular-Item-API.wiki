@@ -59,10 +59,10 @@ Example:
                 }
             ]
         }`  
-## Module Specific Conditions
-These conditions only are able to return true if used in relation to modules
-### parent
-Parent Conditions shift the Condition Context to the parent module if applicable, if no parent module is there this is considered false
+## Module Specific Conditions  
+These conditions only are able to return true if used in relation to modules  
+### parent  
+Parent Conditions shift the Condition Context to the parent module if applicable, if no parent module is there this is considered false  
 Example:  
 `{
             "type": "parent",
@@ -73,9 +73,9 @@ Example:
                     }
                 }
         }`
-### child
-Child Conditions shift the Condition Context to the child module if applicable, if no child module is there this is considered false
-It is tested on all children and as long as one does return true this is considered true
+### child  
+Child Conditions shift the Condition Context to the child module if applicable, if no child module is there this is considered false  
+It is tested on all children and as long as one does return true this is considered true  
 Example:  
 `{
             "type": "child",
@@ -86,8 +86,8 @@ Example:
                     }
                 }
         }`
-### otherModule
-This Condition shifts the context to all modules on the Item, if the subCondition is true for at least one module this is considered true
+### otherModule  
+This Condition shifts the context to all modules on the Item, if the subCondition is true for at least one module this is considered true  
 Example:  
 `{
             "type": "otherModule",
@@ -99,40 +99,40 @@ Example:
                 }
         }`
 
-### module
-This Condition tests if the current module has a certain ID, it is best used with some of the conditions above
+### module  
+This Condition tests if the current module has a certain ID, it is best used with some of the conditions above  
 Example:  
-`{
-            "type": "otherModule",
-            "module": "blade_sword"
+`{  
+            "type": "otherModule",  
+            "module": "blade_sword"  
         }`
-### material
-This Condition tests if the current module has a certain material, it is best used with some of the conditions above
-Example:  
-`{
-            "type": "material",
-            "material": "iron"
-        }`
-### tag
-This Condition tests if the current module has a certain tag, module-tags are used to simply identify groups of related modules like blades or handles
-Example:  
-`{
-            "type": "tag",
-            "tag": "blade"
-        }`
+### material  
+This Condition tests if the current module has a certain material, it is best used with some of the conditions above  
+Example:   
+`{  
+            "type": "material",  
+            "material": "iron"  
+        }`  
+### tag  
+This Condition tests if the current module has a certain tag, module-tags are used to simply identify groups of related modules like blades or handles  
+Example:   
+`{  
+            "type": "tag",  
+            "tag": "blade"  
+        }`  
 
-##Other Types
-### advancement
-This Condition tests if the current assosiated Player has a certain advancement
-to find the correct Ids the /advancement command is very usefull
+##Other Types  
+### advancement  
+This Condition tests if the current assosiated Player has a certain advancement  
+to find the correct Ids the /advancement command is very usefull  
 Example:  
 `    "condition": {
         "type": "advancement",
         "advancement": "minecraft:story/enter_the_nether"
     }`
 ### mod_loaded
-This Condition tests another mod is loaded. this is usually used as a loadCondition for optional jsons
-as mod the mod ID of the other mod is used
+This Condition tests another mod is loaded. this is usually used as a loadCondition for optional jsons  
+as mod the mod ID of the other mod is used  
 Example:  
 `    "condition": {
         "type": "mod_loaded",
