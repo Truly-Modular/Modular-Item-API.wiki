@@ -7,7 +7,7 @@ Conditions allow in a simple way to create complex conditions for certain things
     "type:"condtion_type"  
 }`  
   
-## Types  
+## **Types**  
   
 ### true  
 This condition is always True no matter what  
