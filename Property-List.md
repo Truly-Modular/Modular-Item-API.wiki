@@ -290,6 +290,11 @@ Abilities control Right Click behaviour of an Item
   - This Property is a [Double Property](https://github.com/Truly-Modular/Modular-Item-API/wiki/Property-List/_edit#double-property)
   - this property manages witch modules are allowed to contribute to the Repair Material, lower number means higher prio, all modules with the same number are allowed
 
+### Rarity Property
+  - [java](https://github.com/Truly-Modular/Modular-Item-API/blob/main/common/src/main/java/smartin/miapi/modules/properties/RarityProperty.java)
+  - Key: `rarity`
+  - This Property allows you to set custom rarities, by default "common","uncommon","rare","epic", they are white, yellow,aqua and light purple respectivly
+
 ### Riptide Property
   - [java](https://github.com/Truly-Modular/Modular-Item-API/blob/main/common/src/main/java/smartin/miapi/modules/properties/RiptideProperty.java)
   - Key: `riptide`
