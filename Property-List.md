@@ -65,6 +65,16 @@ Default Property Types:
   - the JSON key allowedMaterials is a List of allowed material keys/material group names.
   - the Cost key is a number and describes how much of that material is needed.
 
+## Ability Properties
+Abilities control Right Click behaviour of an Item
+
+### Block Ability Property 
+  - [java](https://github.com/Truly-Modular/Modular-Item-API/blob/main/common/src/main/java/smartin/miapi/modules/properties/BlockProperty.java)
+  - Key: `blocking`
+  - This Property is a [complex Number](https://github.com/Truly-Modular/Modular-Item-API/wiki/Complex-Number)
+  - Its main use is for scaling the Block Ability
+
+
 ### Airdrag Property 
   - [java](https://github.com/Truly-Modular/Modular-Item-API/blob/main/common/src/main/java/smartin/miapi/modules/properties/AirDragProperty.java)
   - Key: `air_drag`
@@ -151,11 +161,3 @@ For details check the Java implementation
       * (_optional_ <default: none>) `visible`: ([Condition](https://github.com/Truly-Modular/Modular-Item-API/wiki/Conditions)) if this module should be showen in the Crafting UI
       * (_optional_ <default: none>) `craftable`: ([Condition](https://github.com/Truly-Modular/Modular-Item-API/wiki/Conditions)) if this module should be clickAble in the Crafting UI
       * (_optional_ <default: none>) `on_craft`: ([Condition](https://github.com/Truly-Modular/Modular-Item-API/wiki/Conditions)) if this module should be Craftable in the Crafting UI
-
-## Ability Properties
-
-### Block Ability Property 
-  - [java](https://github.com/Truly-Modular/Modular-Item-API/blob/main/common/src/main/java/smartin/miapi/modules/properties/BlockProperty.java)
-  - Key: `blocking`
-  - This Property is a [complex Number](https://github.com/Truly-Modular/Modular-Item-API/wiki/Complex-Number)
-  - Its main use is for scaling the Block Ability
