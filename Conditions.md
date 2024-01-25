@@ -146,7 +146,7 @@ Example:
 
 ```    
 
-##Other Types  
+## Other Types  
 ### advancement  
 This Condition tests if the current assosiated Player has a certain advancement  
 to find the correct Ids the /advancement command is very usefull  
