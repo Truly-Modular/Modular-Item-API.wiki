@@ -1,6 +1,6 @@
 Default Property Types:
 # Property Types;
-## Double Property
+# Double Property
   - Double Properties consist of a complex number. They have the full capabilities like a Attribute has
   - allowed jsons include 
     - `"propertyKey":5`
@@ -12,7 +12,7 @@ Default Property Types:
             }`
     - `"propertyKey":true` -> this is equivalent to 1
   - They are resolved like attributes, so first everything gets added, then all multipliers with "*" as Operation are added together, then all Multipliers with "**" are used to multiply the result.
-## Boolean Property
+# Boolean Property
   - behaves like a double Property, it is considered true if the total value is above 0
 
 # Full Property List
