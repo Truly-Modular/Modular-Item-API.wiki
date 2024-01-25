@@ -68,6 +68,12 @@ Default Property Types:
 ## Ability Properties
 Abilities control Right Click behaviour of an Item
 
+### Ability Property 
+  - [java](https://github.com/Truly-Modular/Modular-Item-API/blob/main/common/src/main/java/smartin/miapi/modules/properties/AbilityProperty.java)
+  - Key: `abilities`
+  - This Property is a List of String keys, it order determines the Order of Right Click Abilites
+  - Abilities set higher are tried first, f.e. `abilities:[        "axe_ability", "throw"]` this would use an axes Strip ability, but if not targeting anything it will try to throw the item instead
+
 ### Block Ability Property 
   - [java](https://github.com/Truly-Modular/Modular-Item-API/blob/main/common/src/main/java/smartin/miapi/modules/properties/BlockProperty.java)
   - Key: `blocking`
@@ -96,6 +102,30 @@ Abilities control Right Click behaviour of an Item
   - Key: `is_enderpearlg`
   - This Property is a [Boolean Property](https://github.com/Truly-Modular/Modular-Item-API/wiki/Property-List/#boolean-property)
   - If true lets Projectiles behaves like an Enderpearl on impact, teleporting the player
+
+## Enchantment Related Properties
+
+### Allowed Enchants Property 
+  - [java](https://github.com/Truly-Modular/Modular-Item-API/blob/main/common/src/main/java/smartin/miapi/modules/properties/EnchantmentProperty.java)
+  - Key: `enchantments`
+  - This Property is a List of allowed or Forbidden Enchants
+  - Example `"crafting_enchants":"allowed:"["minecraft:sharpness","minecraft:protection"]`
+  - Alows for "allowed" and "forbidden" respecivly
+  - This Property determins if an Enchantment can be put onto an Item
+
+### Crafting Enchants Property 
+  - [java](https://github.com/Truly-Modular/Modular-Item-API/blob/main/common/src/main/java/smartin/miapi/modules/properties/CraftingEnchantProperty.java)
+  - Key: `crafting_enchants`
+  - This Property is a Map of Enchantment Identifiers
+  - Example `"crafting_enchants":{"minecraft:sharpness":5,"minecraft:protection":3}
+  - This Property will enchant the Item on Craft with those Enchantments, if the Item allows for this Enchantment
+
+### Fake Enchants Property 
+  - [java](https://github.com/Truly-Modular/Modular-Item-API/blob/main/common/src/main/java/smartin/miapi/modules/properties/FakeEnchantProperty.java)
+  - Key: `fake_enchant`
+  - This Property is a Map of Enchantment Identifiers
+  - Example `"fake_enchant":{"minecraft:sharpness":5,"minecraft:protection":3}
+  - This Property will enchant try to fake the Enchantment onto the item, no Glint or Tooltip will be seen, but in the Crafter GUI u should be able to see the Enchantment
 
 ## Other Properties
 
