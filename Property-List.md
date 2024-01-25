@@ -331,6 +331,12 @@ For details check the Java implementation
   - This Property is a [Boolean Property](https://github.com/Truly-Modular/Modular-Item-API/wiki/Property-List/#boolean-property)
   - If set to true the Item will behave more like a Weapon(loose 2 dura on blockbreak, one on hitting sth, if false the reverse is true)
 
+### Mining Level Property
+  - [java](https://github.com/Truly-Modular/Modular-Item-API/blob/main/common/src/main/java/smartin/miapi/modules/properties/MiningLevelProperty.java)
+  - Key: `mining_level`
+  - This Property manges the Mining level
+  - it is a map `mining_level:{"axe":"[material.mining_level]"}`
+
 ### EquipmentSlot Property 
   - [java](https://github.com/Truly-Modular/Modular-Item-API/blob/main/common/src/main/java/smartin/miapi/modules/properties/EquipmentSlotProperty.java)
   - Key: `equipmentSlot`
