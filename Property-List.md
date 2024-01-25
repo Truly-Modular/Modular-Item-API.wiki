@@ -121,3 +121,10 @@ For details check the Java implementation
       * (_optional_ <default: none>) `craftable`: ([Condition](https://github.com/Truly-Modular/Modular-Item-API/wiki/Conditions)) if this module should be clickAble in the Crafting UI
       * (_optional_ <default: none>) `on_craft`: ([Condition](https://github.com/Truly-Modular/Modular-Item-API/wiki/Conditions)) if this module should be Craftable in the Crafting UI
 
+## Ability Properties
+
+### Block Ability Property 
+  - [java](https://github.com/Truly-Modular/Modular-Item-API/blob/main/common/src/main/java/smartin/miapi/modules/properties/BlockProperty.java)
+  - Key: `blocking`
+  - This Property is a [complex Number](https://github.com/Truly-Modular/Modular-Item-API/wiki/Complex-Number)
+  - Its main use is for scaling the Block Ability
