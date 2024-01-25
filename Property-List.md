@@ -75,23 +75,35 @@ Abilities control Right Click behaviour of an Item
   - Its main use is for scaling the Block Ability
 
 
+
+## Projectile Related Property
+
+
 ### Airdrag Property 
   - [java](https://github.com/Truly-Modular/Modular-Item-API/blob/main/common/src/main/java/smartin/miapi/modules/properties/AirDragProperty.java)
   - Key: `air_drag`
   - This Property is a [Double Property](https://github.com/Truly-Modular/Modular-Item-API/wiki/Property-List#double-property)
   - This Property scales how fast a Projectile looses Speed in air, needs to be between 0 and 1, values above 1 dont lose any speed.
 
-### Armor Penetration Property 
-  - [java](https://github.com/Truly-Modular/Modular-Item-API/blob/main/common/src/main/java/smartin/miapi/modules/properties/ArmorPenProperty.java)
-  - Key: `armor_pen`
-  - This Property is a [Double Property](https://github.com/Truly-Modular/Modular-Item-API/wiki/Property-List/_edit#double-property)
-  - This Property is ingame scaled with a limited growth function so high values don't get ridiculous.
-
 ### Arrow Property 
   - [java](https://github.com/Truly-Modular/Modular-Item-API/blob/main/common/src/main/java/smartin/miapi/modules/properties/ArrowProperty.java)
   - Key: `is_arrow`
   - This Property is a [Boolean Property](https://github.com/Truly-Modular/Modular-Item-API/wiki/Property-List/#boolean-property)
   - This Property determines if a Projectile is internally treated like an arrow or thrown Item, this changes some damage calculations
+
+### Enderpearl Property 
+  - [java](https://github.com/Truly-Modular/Modular-Item-API/blob/main/common/src/main/java/smartin/miapi/modules/properties/EnderpearlProperty.java)
+  - Key: `is_enderpearlg`
+  - This Property is a [Boolean Property](https://github.com/Truly-Modular/Modular-Item-API/wiki/Property-List/#boolean-property)
+  - If true lets Projectiles behaves like an Enderpearl on impact, teleporting the player
+
+## Other Properties
+
+### Armor Penetration Property 
+  - [java](https://github.com/Truly-Modular/Modular-Item-API/blob/main/common/src/main/java/smartin/miapi/modules/properties/ArmorPenProperty.java)
+  - Key: `armor_pen`
+  - This Property is a [Double Property](https://github.com/Truly-Modular/Modular-Item-API/wiki/Property-List/_edit#double-property)
+  - This Property is ingame scaled with a limited growth function so high values don't get ridiculous.
 
 ### Snow Walk Property 
   - [java](https://github.com/Truly-Modular/Modular-Item-API/blob/main/common/src/main/java/smartin/miapi/modules/properties/CanWalkOnSnow.java)
@@ -118,7 +130,6 @@ For details check the Java implementation
   - Key: `displayName`
   - This Property is a simple String containing the Language key for the Items Displayname
 
-
 ### Durability Property 
   - [java](https://github.com/Truly-Modular/Modular-Item-API/blob/main/common/src/main/java/smartin/miapi/modules/properties/DurabilityProperty.java)
   - Key: `cryo`
@@ -129,12 +140,6 @@ For details check the Java implementation
   - [java](https://github.com/Truly-Modular/Modular-Item-API/blob/main/common/src/main/java/smartin/miapi/modules/properties/EnchantmentProperty.java)
   - Key: `enchantments`
   - This Property contains an allowList and denyList of Enchantments, check the Java Implementations or example Modules for details
-
-### Enderpearl Property 
-  - [java](https://github.com/Truly-Modular/Modular-Item-API/blob/main/common/src/main/java/smartin/miapi/modules/properties/EnderpearlProperty.java)
-  - Key: `is_enderpearlg`
-  - This Property is a [Boolean Property](https://github.com/Truly-Modular/Modular-Item-API/wiki/Property-List/#boolean-property)
-  - If true lets Projectiles behaves like an Enderpearl on impact, teleporting the player
 
 ### EquipmentSlot Property 
   - [java](https://github.com/Truly-Modular/Modular-Item-API/blob/main/common/src/main/java/smartin/miapi/modules/properties/EquipmentSlotProperty.java)
