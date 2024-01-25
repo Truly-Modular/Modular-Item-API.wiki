@@ -65,7 +65,7 @@ Default Property Types:
   - the JSON key allowedMaterials is a List of allowed material keys/material group names.
   - the Cost key is a number and describes how much of that material is needed.
 
-## Ability Properties
+# Ability Properties
 Abilities control Right Click behaviour of an Item
 
 ### Ability Property 
@@ -81,8 +81,7 @@ Abilities control Right Click behaviour of an Item
   - Its main use is for scaling the Block Ability
 
 
-
-## Projectile Related Property
+# Projectile Related Property
 
 
 ### Airdrag Property 
@@ -129,7 +128,7 @@ Abilities control Right Click behaviour of an Item
   - This Property is a [Boolean Property](https://github.com/Truly-Modular/Modular-Item-API/wiki/Property-List/#boolean-property)
   - If true lets Projectiles teleports the entity hit by this like it has eaten a Chorus Fruit
 
-## Enchantment Related Properties
+# Enchantment Related Properties
 
 ### Allowed Enchants Property 
   - [java](https://github.com/Truly-Modular/Modular-Item-API/blob/main/common/src/main/java/smartin/miapi/modules/properties/EnchantmentProperty.java)
@@ -155,7 +154,7 @@ Abilities control Right Click behaviour of an Item
   - This Property will enchant try to fake the Enchantment onto the item, no Glint or Tooltip will be seen, but in the Crafter GUI u should be able to see the Enchantment
   - Respects [This](https://github.com/Truly-Modular/Modular-Item-API/wiki/Property-List#allowed-enchants-property)
 
-## Other Properties
+# Other Properties
 
 ### Attribute Property
   - [java](https://github.com/Truly-Modular/Modular-Item-API/blob/main/common/src/main/java/smartin/miapi/modules/properties/AttributeProperty.java)
