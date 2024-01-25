@@ -37,7 +37,7 @@ Default Property Types:
 ### Airdrag Property 
   - [java](https://github.com/Truly-Modular/Modular-Item-API/blob/main/common/src/main/java/smartin/miapi/modules/properties/AirDragProperty.java)
   - Key: `air_drag`
-  - This Property is a [Double Property](https://github.com/Truly-Modular/Modular-Item-API/wiki/Property-List/_edit#double-property)
+  - This Property is a [Double Property](https://github.com/Truly-Modular/Modular-Item-API/wiki/Property-List#double-property)
   - This Property scales how fast a Projectile looses Speed in air, needs to be between 0 and 1, values above 1 dont lose any speed.
 
 ### Armor Penetration Property 
@@ -49,26 +49,26 @@ Default Property Types:
 ### Arrow Property 
   - [java](https://github.com/Truly-Modular/Modular-Item-API/blob/main/common/src/main/java/smartin/miapi/modules/properties/ArrowProperty.java)
   - Key: `is_arrow`
-  - This Property is a [Boolean Property](https://github.com/Truly-Modular/Modular-Item-API/wiki/Property-List/_edit#boolean-property)
+  - This Property is a [Boolean Property](https://github.com/Truly-Modular/Modular-Item-API/wiki/Property-List/#boolean-property)
   - This Property determines if a Projectile is internally treated like an arrow or thrown Item, this changes some damage calculations
 
 ### Snow Walk Property 
   - [java](https://github.com/Truly-Modular/Modular-Item-API/blob/main/common/src/main/java/smartin/miapi/modules/properties/CanWalkOnSnow.java)
   - Key: `canWalkOnSnow`
-  - This Property is a [Boolean Property](https://github.com/Truly-Modular/Modular-Item-API/wiki/Property-List/_edit#boolean-property)
+  - This Property is a [Boolean Property](https://github.com/Truly-Modular/Modular-Item-API/wiki/Property-List/#boolean-property)
   - if set to true and on Boots the player can walk over powdered snow like if hes wearing leather boots
 
 
 ### Channeling Property 
   - [java](https://github.com/Truly-Modular/Modular-Item-API/blob/main/common/src/main/java/smartin/miapi/modules/properties/ChannelingProperty.java)
   - Key: `channeling`
-  - This Property is a [Boolean Property](https://github.com/Truly-Modular/Modular-Item-API/wiki/Property-List/_edit#boolean-property)
+  - This Property is a [Boolean Property](https://github.com/Truly-Modular/Modular-Item-API/wiki/Property-List/#boolean-property)
   - If true lets Projectiles summon lightning on Impact like if it was enchanted with Channeling
 
 ### Cryo Property 
   - [java](https://github.com/Truly-Modular/Modular-Item-API/blob/main/common/src/main/java/smartin/miapi/modules/properties/CryoProperty.java)
   - Key: `cryo`
-  - This Property is a [Double Property](https://github.com/Truly-Modular/Modular-Item-API/wiki/Property-List/_edit#double-property)
+  - This Property is a [Double Property](https://github.com/Truly-Modular/Modular-Item-API/wiki/Property-List/#double-property)
   - This Property applies Cryo on ArrowHit if it is on the arrow. The higher the value, the longer and higher the applied Cryo effect is.  
 For details check the Java implementation
 
@@ -81,7 +81,7 @@ For details check the Java implementation
 ### Durability Property 
   - [java](https://github.com/Truly-Modular/Modular-Item-API/blob/main/common/src/main/java/smartin/miapi/modules/properties/DurabilityProperty.java)
   - Key: `cryo`
-  - This Property is a [Double Property](https://github.com/Truly-Modular/Modular-Item-API/wiki/Property-List/_edit#double-property)
+  - This Property is a [Double Property](https://github.com/Truly-Modular/Modular-Item-API/wiki/Property-List/#double-property)
   - This Property determines the total Durability of the Item
 
 ### Enchantments Property 
@@ -92,7 +92,7 @@ For details check the Java implementation
 ### Enderpearl Property 
   - [java](https://github.com/Truly-Modular/Modular-Item-API/blob/main/common/src/main/java/smartin/miapi/modules/properties/EnderpearlProperty.java)
   - Key: `is_enderpearlg`
-  - This Property is a [Boolean Property](https://github.com/Truly-Modular/Modular-Item-API/wiki/Property-List/_edit#boolean-property)
+  - This Property is a [Boolean Property](https://github.com/Truly-Modular/Modular-Item-API/wiki/Property-List/#boolean-property)
   - If true lets Projectiles behaves like an Enderpearl on impact, teleporting the player
 
 ### EquipmentSlot Property 
