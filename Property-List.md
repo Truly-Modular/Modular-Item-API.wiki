@@ -15,7 +15,7 @@ Default Property Types:
 ## Boolean Property
   - behaves like a double Property, it is considered true if the total value is above 0
 
-#Full Property List
+# Full Property List
 
 ### Allowed Material Property 
   - [java](https://github.com/Truly-Modular/Modular-Item-API/blob/main/common/src/main/java/smartin/miapi/modules/properties/AllowedMaterial.java)
