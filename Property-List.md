@@ -346,6 +346,22 @@ For details check the Java implementation
   - Key: `equipmentSlot`
   - This Property allows for a String for the prefered equipment slot, this is a bit wonky due to minecrafts behaviour sometimes, it is recommnended to stick to the slots the Itemclass behind the Id is registered for.
 
+### ApoliPower Property 
+  - [java](https://github.com/Truly-Modular/Modular-Item-API/blob/main/common/src/main/java/smartin/miapi/modules/properties/compat/ApoliPowersProperty.java)
+  - Key: `apoli_powers`
+  - This Property allows for a list of apoli Powers.
+  - Example:
+```
+{
+    "apoli_powers": [{
+      "powerId" : "origins:fall_immunity",
+      "slot" : "mainhand",
+      "isHidden" : false,
+      "isNegative" : false
+    }]
+  }
+```
+
 ### Crafting Condition Property Property 
   - [java](https://github.com/Truly-Modular/Modular-Item-API/blob/main/common/src/main/java/smartin/miapi/modules/properties/CraftingConditionProperty.java)
   - Key: `crafting_condition`
