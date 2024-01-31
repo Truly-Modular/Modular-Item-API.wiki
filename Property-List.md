@@ -260,11 +260,21 @@ Abilities control Right Click behaviour of an Item
   - This Property is a [Double Property](https://github.com/Truly-Modular/Modular-Item-API/wiki/Property-List/_edit#double-property)
   - this property currently passivly eats a players XP to repair itself
 
-### Lore Property
-  - [java](https://github.com/Truly-Modular/Modular-Item-API/blob/main/common/src/main/java/smartin/miapi/modules/properties/LoreProperty.java)
+### Item Lore Property 
+  - [java](https://github.com/Truly-Modular/Modular-Item-API/blob/main/common/src/main/java/smartin/miapi/modules/properties/compat/LoreProperty.java)
   - Key: `itemLore`
-  - This Property is used to add Custom ItemLore onto an Item
-  - This is quite complicated and partially still under construction, please ask on the Discord for details
+  - This Property allows for a list Item Lores.
+  - Position can be Top or Bottom
+  - The text element allows for [this](https://minecraft.wiki/w/Formatting_codes#Use_in_custom_language_packs)
+  - Example:
+```
+{
+    "itemLore": [{
+      "position" : "top",
+      "text" : "TextElement"
+    }]
+  }
+```
 
 ### Luminous Learning Property
   - [java](https://github.com/Truly-Modular/Modular-Item-API/blob/main/common/src/main/java/smartin/miapi/modules/properties/LuminousLearningProperty.java)
@@ -358,22 +368,6 @@ For details check the Java implementation
       "slot" : "mainhand",
       "isHidden" : false,
       "isNegative" : false
-    }]
-  }
-```
-
-### Item Lore Property 
-  - [java](https://github.com/Truly-Modular/Modular-Item-API/blob/main/common/src/main/java/smartin/miapi/modules/properties/compat/LoreProperty.java)
-  - Key: `itemLore`
-  - This Property allows for a list Item Lores.
-  - Position can be Top or Bottom
-  - The text element allows for [this](https://minecraft.wiki/w/Formatting_codes#Use_in_custom_language_packs)
-  - Example:
-```
-{
-    "itemLore": [{
-      "position" : "top",
-      "text" : "TextElement"
     }]
   }
 ```
