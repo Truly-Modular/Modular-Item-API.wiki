@@ -362,7 +362,7 @@ For details check the Java implementation
   }
 ```
 
-### ApoliPower Property 
+### Item Lore Property 
   - [java](https://github.com/Truly-Modular/Modular-Item-API/blob/main/common/src/main/java/smartin/miapi/modules/properties/compat/LoreProperty.java)
   - Key: `itemLore`
   - This Property allows for a list Item Lores.
