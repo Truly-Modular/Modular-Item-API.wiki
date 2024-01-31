@@ -362,6 +362,22 @@ For details check the Java implementation
   }
 ```
 
+### ApoliPower Property 
+  - [java](https://github.com/Truly-Modular/Modular-Item-API/blob/main/common/src/main/java/smartin/miapi/modules/properties/compat/LoreProperty.java)
+  - Key: `itemLore`
+  - This Property allows for a list Item Lores.
+  - Position can be Top or Bottom
+  - The text element allows for [this](https://minecraft.wiki/w/Formatting_codes#Use_in_custom_language_packs)
+  - Example:
+```
+{
+    "itemLore": [{
+      "position" : "top",
+      "text" : "TextElement"
+    }]
+  }
+```
+
 ### Crafting Condition Property Property 
   - [java](https://github.com/Truly-Modular/Modular-Item-API/blob/main/common/src/main/java/smartin/miapi/modules/properties/CraftingConditionProperty.java)
   - Key: `crafting_condition`
