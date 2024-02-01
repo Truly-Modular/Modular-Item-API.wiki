@@ -264,8 +264,9 @@ Abilities control Right Click behaviour of an Item
   - [java](https://github.com/Truly-Modular/Modular-Item-API/blob/main/common/src/main/java/smartin/miapi/modules/properties/compat/LoreProperty.java)
   - Key: `itemLore`
   - This Property allows for a list Item Lores.
-  - Position can be Top or Bottom
-  - The text element allows for [this](https://minecraft.wiki/w/Formatting_codes#Use_in_custom_language_packs)
+  - The "position" element can be "top" or "bottom". Top appears under item name, bottom appears above the advanced tooltip section.
+  - The "priority" element is optional, defaulting to 0. Lower numbers will make this appear above other text, higher numbers will make it appear below other text.
+  - The "text" element allows for [this](https://minecraft.wiki/w/Formatting_codes#Use_in_custom_language_packs)
   - Example:
 ```
 {
