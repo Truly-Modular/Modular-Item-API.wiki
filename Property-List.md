@@ -360,6 +360,7 @@ For details check the Java implementation
   - Same with the Material stats, if a stat is not set it defaults to 0
   - For Obvious reasons of self reference no complex Numbers are allowed here
   - the property is a simple JSON Map
+  - "[module.cost]" will always be redirected to the cost of the [AllowedMaterials property](https://github.com/Truly-Modular/Modular-Item-API/wiki/Property-List#allowed-material-property)
   - Example:
 ```
 {
