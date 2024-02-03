@@ -349,8 +349,27 @@ For details check the Java implementation
 ### Mining Level Property
   - [java](https://github.com/Truly-Modular/Modular-Item-API/blob/main/common/src/main/java/smartin/miapi/modules/properties/MiningLevelProperty.java)
   - Key: `mining_level`
-  - This Property manges the Mining level
+  - This Property manages the Mining level
   - it is a map `mining_level:{"axe":"[material.mining_level]"}`
+
+### Module Stats Property
+  - [java](https://github.com/Truly-Modular/Modular-Item-API/blob/main/common/src/main/java/smartin/miapi/modules/properties/ModuleStats.java)
+  - Key: `module_stats`
+  - This Property supplies stats that are similar to material stat, reachable by "[module.custom_stat]"
+  - The idea is to give Synergies and Material Properties some guidance on for stats
+  - Same with the Material stats, if a stat is not set it defaults to 0
+  - For Obvious reasons of self reference no complex Numbers are allowed here
+  - the property is a simple JSON Map
+  - Example:
+```
+{
+    "module_stats": {
+        "gem_size": 1,
+        "power": 5
+    }
+  }
+```
+
 
 ### EquipmentSlot Property 
   - [java](https://github.com/Truly-Modular/Modular-Item-API/blob/main/common/src/main/java/smartin/miapi/modules/properties/EquipmentSlotProperty.java)
