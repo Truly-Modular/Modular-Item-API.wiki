@@ -151,7 +151,7 @@ Abilities control Right Click behaviour of an Item
   - Key: `fake_enchant`
   - This Property is a Map of Enchantment Identifiers
   - Example `"fake_enchant":{"minecraft:sharpness":5,"minecraft:protection":3}
-  - This Property will enchant try to fake the Enchantment onto the item, no Glint or Tooltip will be seen, but in the Crafter GUI u should be able to see the Enchantment
+  - This Property will try to fake the Enchantment onto the item, no Glint or Tooltip will be seen, but in the Crafter GUI u should be able to see the Enchantment and the Effect should be applied
   - Respects [This](https://github.com/Truly-Modular/Modular-Item-API/wiki/Property-List#allowed-enchants-property)
 
 # Other Properties
