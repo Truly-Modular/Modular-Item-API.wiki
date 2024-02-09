@@ -120,7 +120,7 @@ This Condition tests if the current module has a certain ID, it is best used wit
 Example:
 ```json
 {
-	"type": "otherModule",  
+	"type": "module",  
 	"module": "blade_sword"  
 }
 
