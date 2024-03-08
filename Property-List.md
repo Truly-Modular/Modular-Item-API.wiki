@@ -166,8 +166,10 @@ Abilities control Right Click behaviour of an Item
     * `value` : this is a [complex Number](https://github.com/Truly-Modular/Modular-Item-API/wiki/Complex-Number) and the value of the Attribute . this is required
     * `operation` : This is the Operation used. allowed values are `+`,`*`,`**`. this is required   
     * `slot` : The slot in witch the attribute should be active. this is required   
-    * `uuid` : the UUID of the attribute. Same UUID without `seperateOnItem = true' will be merged into a single add on the Item this is optional
-    * `seperateOnItem` : a Boolean value, defaults to false. if set to true this Entry will be listed seperatly on the Item
+    * `target_operation` : the Target Operation to merge to
+    * use the following only together and if you know what you are doing, uuid should be used for Attackdamage and Attackspeed to be green
+      * `uuid` : the UUID of the attribute. Same UUID without `seperateOnItem = true' will be merged into a single add on the Item this is optional
+      * `seperateOnItem` : a Boolean value, defaults to false. if set to true this Entry will be listed seperatly on the Item
 
 ### Armor Penetration Property 
   - [java](https://github.com/Truly-Modular/Modular-Item-API/blob/main/common/src/main/java/smartin/miapi/modules/properties/EquipmentSlotProperty.java)
