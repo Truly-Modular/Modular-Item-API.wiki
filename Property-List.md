@@ -399,6 +399,6 @@ For details check the Java implementation
   - [java](https://github.com/Truly-Modular/Modular-Item-API/blob/main/common/src/main/java/smartin/miapi/modules/properties/CraftingConditionProperty.java)
   - Key: `crafting_condition`
   - this property contains 3 Conditions:
-      * (_optional_ <default: none>) `visible`: ([Condition](https://github.com/Truly-Modular/Modular-Item-API/wiki/Conditions)) if this module should be showen in the Crafting UI
-      * (_optional_ <default: none>) `craftable`: ([Condition](https://github.com/Truly-Modular/Modular-Item-API/wiki/Conditions)) if this module should be clickAble in the Crafting UI
-      * (_optional_ <default: none>) `on_craft`: ([Condition](https://github.com/Truly-Modular/Modular-Item-API/wiki/Conditions)) if this module should be Craftable in the Crafting UI
+      * (_optional_ <default: none>) `visible`: ([Condition](https://github.com/Truly-Modular/Modular-Item-API/wiki/Json-Data-Types#conditions)) if this module should be showen in the Crafting UI
+      * (_optional_ <default: none>) `craftable`: ([Condition](https://github.com/Truly-Modular/Modular-Item-API/wiki/Json-Data-Types#conditions)) if this module should be clickAble in the Crafting UI
+      * (_optional_ <default: none>) `on_craft`: ([Condition](https://github.com/Truly-Modular/Modular-Item-API/wiki/Json-Data-Types#conditions)) if this module should be Craftable in the Crafting UI
