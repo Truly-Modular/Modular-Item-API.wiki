@@ -87,20 +87,20 @@ Abilities control Right Click behaviour of an Item
 ### Airdrag Property 
   - [java](https://github.com/Truly-Modular/Modular-Item-API/blob/main/common/src/main/java/smartin/miapi/modules/properties/AirDragProperty.java)
   - Key: `air_drag`
-  - This Property is a [Double Property](https://github.com/Truly-Modular/Modular-Item-API/wiki/Property-List#double-property)
+  - This Property is a [Double Property](https://github.com/Truly-Modular/Modular-Item-API/wiki/Json-Data-Types#complex-numbers)
   - This Property scales how fast a Projectile looses Speed in air, needs to be between 0 and 1, values above 1 dont lose any speed.
 
 ### Waterdrag Property 
   - [java](https://github.com/Truly-Modular/Modular-Item-API/blob/main/common/src/main/java/smartin/miapi/modules/properties/WaterDragProperty.java)
   - Key: `water_drag`
-  - This Property is a [Double Property](https://github.com/Truly-Modular/Modular-Item-API/wiki/Property-List#double-property)
+  - This Property is a [Double Property](https://github.com/Truly-Modular/Modular-Item-API/wiki/Json-Data-Types#complex-numbers)
   - This Property scales how fast a Projectile looses Speed in Water, needs to be between 0 and 1, values above 1 dont lose any speed.
 
 
 ### WaterGravity Property 
   - [java](https://github.com/Truly-Modular/Modular-Item-API/blob/main/common/src/main/java/smartin/miapi/modules/properties/WaterGravityProperty.java)
   - Key: `water_gravity`
-  - This Property is a [Double Property](https://github.com/Truly-Modular/Modular-Item-API/wiki/Property-List#double-property)
+  - This Property is a [Double Property](https://github.com/Truly-Modular/Modular-Item-API/wiki/Json-Data-Types#complex-numbers)
   - This Property scales how heavy a Player is considered under water and how fast he sinks
 
 ### Arrow Property 
