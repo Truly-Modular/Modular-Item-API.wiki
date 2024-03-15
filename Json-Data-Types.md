@@ -13,6 +13,27 @@ They need to register like seen in the [RegistryInventory](https://github.com/Tr
  - complex numbers allow for resolving of complex math equations like sin or log
  - allows for referncing of material related stats via [material.JSONKEY]
 
+<details>  
+  
+## Resolvers:  
+### Collect  
+  - allows for subvarients of "add","max","min","average"
+  - the variant can all be followed by any other resolver
+  - Example [collect.max.material.durability]
+
+### Module
+  - "[module.someStat]"
+  - reference a defined stat in a module
+
+### Material-Module / Module-Material
+  - "[module-material.durability]" "[material-module.durability]"
+  - this will try to first use the first option, and if no specific stat was set will fallback to the second 
+
+### Count
+  - "[count.module]" -> total number of modules on the item
+  - "[count.submodules]" -> total number of submodules on the item
+</details>
+
 ## Conditions  
   
 Conditions allow in a simple way to create complex conditions for certain things to apply  
