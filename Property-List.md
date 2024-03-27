@@ -135,23 +135,23 @@ Abilities control Right Click behaviour of an Item
   - Key: `enchantments`
   - This Property is a List of allowed or Forbidden Enchants
   - Example `"crafting_enchants":"allowed:"["minecraft:sharpness","minecraft:protection"]`
-  - Alows for "allowed" and "forbidden" respecivly
-  - This Property determins if an Enchantment can be put onto an Item
+  - Alows for `allowed` and `forbidden` respectively
+  - This Property determines if an Enchantment can be put onto an Item
 
 ### Crafting Enchants Property 
   - [java](https://github.com/Truly-Modular/Modular-Item-API/blob/main/common/src/main/java/smartin/miapi/modules/properties/CraftingEnchantProperty.java)
   - Key: `crafting_enchants`
-  - This Property is a Map of Enchantment Identifiers
-  - Example `"crafting_enchants":{"minecraft:sharpness":5,"minecraft:protection":3}
   - This Property will enchant the Item on Craft with those Enchantments, if the Item allows for this Enchantment
+  - This Property is a Map of Enchantment Identifiers
+  - Example `"crafting_enchants":{"minecraft:sharpness":5,"minecraft:protection":3}`
   - Respects [This](https://github.com/Truly-Modular/Modular-Item-API/wiki/Property-List#allowed-enchants-property)
 
 ### Fake Enchants Property 
   - [java](https://github.com/Truly-Modular/Modular-Item-API/blob/main/common/src/main/java/smartin/miapi/modules/properties/FakeEnchantProperty.java)
   - Key: `fake_enchant`
-  - This Property is a Map of Enchantment Identifiers
-  - Example `"fake_enchant":{"minecraft:sharpness":5,"minecraft:protection":3}
   - This Property will try to fake the Enchantment onto the item, no Glint or Tooltip will be seen, but in the Crafter GUI u should be able to see the Enchantment and the Effect should be applied
+  - This Property is a Map of Enchantment Identifiers
+  - Example `"fake_enchant":{"minecraft:sharpness":5,"minecraft:protection":3}`
   - Respects [This](https://github.com/Truly-Modular/Modular-Item-API/wiki/Property-List#allowed-enchants-property)
 
 # Other Properties
