@@ -382,7 +382,7 @@ For details check the Java implementation
   - If set to true the Item will behave more like a Weapon(loose 2 dura on blockbreak, one on hitting sth, if false the reverse is true)
 
 
-## Compat Properties
+# Compat Properties
 
 ### ApoliPower Property 
   - [java](https://github.com/Truly-Modular/Modular-Item-API/blob/main/common/src/main/java/smartin/miapi/modules/properties/compat/ApoliPowersProperty.java)
