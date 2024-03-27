@@ -1,3 +1,4 @@
+
 Default Property Types:
 # Property Types;
 ## Double Property
@@ -177,12 +178,26 @@ Abilities control Right Click behaviour of an Item
   - This Property is a [Double Property](https://github.com/Truly-Modular/Modular-Item-API/wiki/Property-List/_edit#double-property)
   - This Property is ingame scaled with a limited growth function so high values don't get ridiculous.
 
-### Armor Penetration Property 
-  - [java](https://github.com/Truly-Modular/Modular-Item-API/blob/main/common/src/main/java/smartin/miapi/modules/properties/ArmorPenProperty.java)
-  - Key: `equipmentSlot`
-  - This Property is a Simple String Property
-  - Example: `"equipmentSlot":"helmet"`
-  - This Property should make the Item Equipable on the Equipment Slot. Its heavily recommneded to use an ItemId that is allowed on that slot as well
+
+### Crafting Condition Property Property 
+  - [java](https://github.com/Truly-Modular/Modular-Item-API/blob/main/common/src/main/java/smartin/miapi/modules/properties/CraftingConditionProperty.java)
+  - Key: `crafting_condition`
+  - this property contains 3 Conditions:
+      * (_optional_ <default: none>) `visible`: ([Condition](https://github.com/Truly-Modular/Modular-Item-API/wiki/Json-Data-Types#conditions)) if this module should be showen in the Crafting UI
+      * (_optional_ <default: none>) `craftable`: ([Condition](https://github.com/Truly-Modular/Modular-Item-API/wiki/Json-Data-Types#conditions)) if this module should be clickAble in the Crafting UI
+      * (_optional_ <default: none>) `on_craft`: ([Condition](https://github.com/Truly-Modular/Modular-Item-API/wiki/Json-Data-Types#conditions)) if this module should be Craftable in the Crafting UI
+
+### Fake Item Tag
+  - [java](https://github.com/Truly-Modular/Modular-Item-API/blob/main/common/src/main/java/smartin/miapi/modules/properties/FakeItemTagProperty.java)
+  - Key: `fake_item_tag`
+  - This Property is a List if Tag Identifiers
+  - It tries to fake the Item tag onto the Item. This might cause issues with certain tags or mods and might not be detected Correctly
+ 
+### FireProof Property 
+  - [java](https://github.com/Truly-Modular/Modular-Item-API/blob/main/common/src/main/java/smartin/miapi/modules/properties/FireProof.java)
+  - Key: `fireProof`
+  - This Property is a [Boolean Property](https://github.com/Truly-Modular/Modular-Item-API/wiki/Property-List/#boolean-property)
+  - if set to true items wont burn and behave like Netherite Items
 
 ### Food Exhaustion
   - [java](https://github.com/Truly-Modular/Modular-Item-API/blob/main/common/src/main/java/smartin/miapi/modules/properties/ExhaustionProperty.java)
@@ -190,29 +205,36 @@ Abilities control Right Click behaviour of an Item
   - This Property is a [Double Property](https://github.com/Truly-Modular/Modular-Item-API/wiki/Property-List/_edit#double-property)
   - this property introduces a passive Food Drain onto the Player if a Item with this is worn
 
-### Fake Item Tag
-  - [java](https://github.com/Truly-Modular/Modular-Item-API/blob/main/common/src/main/java/smartin/miapi/modules/properties/FakeItemTagProperty.java)
-  - Key: `fake_item_tag`
-  - This Property is a List if Tag Identifiers
-  - It tries to fake the Item tag onto the Item. This might cause issues with certain tags or mods and might not be detected Correctly
-
-### FireProof Property 
-  - [java](https://github.com/Truly-Modular/Modular-Item-API/blob/main/common/src/main/java/smartin/miapi/modules/properties/FireProof.java)
-  - Key: `fireProof`
-  - This Property is a [Boolean Property](https://github.com/Truly-Modular/Modular-Item-API/wiki/Property-List/#boolean-property)
-  - if set to true items wont burn and behave like Netherite Items
-
-### Snow Walk Property 
-  - [java](https://github.com/Truly-Modular/Modular-Item-API/blob/main/common/src/main/java/smartin/miapi/modules/properties/CanWalkOnSnow.java)
-  - Key: `canWalkOnSnow`
-  - This Property is a [Boolean Property](https://github.com/Truly-Modular/Modular-Item-API/wiki/Property-List/#boolean-property)
-  - if set to true and on Boots the player can walk over powdered snow like if hes wearing leather boots
-
 ### Channeling Property 
   - [java](https://github.com/Truly-Modular/Modular-Item-API/blob/main/common/src/main/java/smartin/miapi/modules/properties/ChannelingProperty.java)
   - Key: `channeling`
   - This Property is a [Boolean Property](https://github.com/Truly-Modular/Modular-Item-API/wiki/Property-List/#boolean-property)
   - If true lets Projectiles summon lightning on Impact like if it was enchanted with Channeling
+
+### Cryo Property 
+  - [java](https://github.com/Truly-Modular/Modular-Item-API/blob/main/common/src/main/java/smartin/miapi/modules/properties/CryoProperty.java)
+  - Key: `cryo`
+  - This Property is a [Double Property](https://github.com/Truly-Modular/Modular-Item-API/wiki/Property-List/#double-property)
+  - This Property applies Cryo on ArrowHit if it is on the arrow. The higher the value, the longer and higher the applied Cryo effect is.  
+For details check the Java implementation
+
+### Display Name Property 
+  - [java](https://github.com/Truly-Modular/Modular-Item-API/blob/main/common/src/main/java/smartin/miapi/modules/properties/DisplayNameProperty.java)
+  - Key: `displayName`
+  - This Property is a simple String containing the Language key for the Items Displayname
+
+### Durability Property 
+  - [java](https://github.com/Truly-Modular/Modular-Item-API/blob/main/common/src/main/java/smartin/miapi/modules/properties/DurabilityProperty.java)
+  - Key: `cryo`
+  - This Property is a [Double Property](https://github.com/Truly-Modular/Modular-Item-API/wiki/Property-List/#double-property)
+  - This Property determines the total Durability of the Item
+
+### Equipmentslot Property
+  - [java](https://github.com/Truly-Modular/Modular-Item-API/blob/main/common/src/main/java/smartin/miapi/modules/properties/ArmorPenProperty.java)
+  - Key: `equipmentSlot`
+  - This Property is a Simple String Property
+  - Example: `"equipmentSlot":"helmet"`
+  - This Property should make the Item Equipable on the Equipment Slot. Its heavily recommneded to use an ItemId that is allowed on that slot as well
 
 ### Fortune Property
   - [java](https://github.com/Truly-Modular/Modular-Item-API/blob/main/common/src/main/java/smartin/miapi/modules/properties/FortuneProperty.java)
@@ -226,7 +248,7 @@ Abilities control Right Click behaviour of an Item
   - This Property is a [Double Property](https://github.com/Truly-Modular/Modular-Item-API/wiki/Property-List/_edit#double-property)
   - this property increases Damage the lower Durability is
   
-### Current Health Damage Property
+### Health Percentage Damage Property
   - [java](https://github.com/Truly-Modular/Modular-Item-API/blob/main/common/src/main/java/smartin/miapi/modules/properties/HealthPercentDamage.java)
   - Key: `healthPercent`
   - This Property is a [Double Property](https://github.com/Truly-Modular/Modular-Item-API/wiki/Property-List/_edit#double-property)
@@ -256,12 +278,6 @@ Abilities control Right Click behaviour of an Item
   - This Property is a simple Identifier String
   - Any string here needs to be registered in Java and all defaults can be seen [here](https://github.com/Truly-Modular/Modular-Item-API/blob/e7b07ae43a970a74b13fbc9d4fc15888f99a6114/common/src/main/java/smartin/miapi/registries/RegistryInventory.java#L242)
 
-### Leeching Property
-  - [java](https://github.com/Truly-Modular/Modular-Item-API/blob/main/common/src/main/java/smartin/miapi/modules/properties/LeechingProperty.java)
-  - Key: `leeching`
-  - This Property is a [Double Property](https://github.com/Truly-Modular/Modular-Item-API/wiki/Property-List/_edit#double-property)
-  - this property currently passivly eats a players XP to repair itself
-
 ### Item Lore Property 
   - [java](https://github.com/Truly-Modular/Modular-Item-API/blob/main/common/src/main/java/smartin/miapi/modules/properties/compat/LoreProperty.java)
   - Key: `itemLore`
@@ -279,80 +295,25 @@ Abilities control Right Click behaviour of an Item
   }
 ```
 
+### Leeching Property
+  - [java](https://github.com/Truly-Modular/Modular-Item-API/blob/main/common/src/main/java/smartin/miapi/modules/properties/LeechingProperty.java)
+  - Key: `leeching`
+  - This Property is a [Double Property](https://github.com/Truly-Modular/Modular-Item-API/wiki/Property-List/_edit#double-property)
+  - this property currently passivly eats a players XP to repair itself
+
+
 ### Luminous Learning Property
   - [java](https://github.com/Truly-Modular/Modular-Item-API/blob/main/common/src/main/java/smartin/miapi/modules/properties/LuminousLearningProperty.java)
   - Key: `luminiousLearning`
   - This Property is a [Double Property](https://github.com/Truly-Modular/Modular-Item-API/wiki/Property-List/_edit#double-property)
   - this property increases Xp Drops from Blocks and Drops
 
-### Pillagers Guard Property
-  - [java](https://github.com/Truly-Modular/Modular-Item-API/blob/main/common/src/main/java/smartin/miapi/modules/properties/PillagesGuard.java)
-  - Key: `pillagerGuard`
-  - This Property is a [Double Property](https://github.com/Truly-Modular/Modular-Item-API/wiki/Property-List/_edit#double-property)
-  - this property decreases Damage from Pillagers and other Raid related Mobs
-
-### Priority Property
-  - [java](https://github.com/Truly-Modular/Modular-Item-API/blob/main/common/src/main/java/smartin/miapi/modules/properties/PillagesGuard.java)
-  - Key: `priority`
-  - This Property is a [Double Property](https://github.com/Truly-Modular/Modular-Item-API/wiki/Property-List/_edit#double-property)
-  - this property determins the Ordering in the GUI, lower Prio is sorted Higher
-
-### RepairPriority Property
-  - [java](https://github.com/Truly-Modular/Modular-Item-API/blob/main/common/src/main/java/smartin/miapi/modules/properties/RepairPriority.java)
-  - Key: `repairPriority`
-  - This Property is a [Double Property](https://github.com/Truly-Modular/Modular-Item-API/wiki/Property-List/_edit#double-property)
-  - this property manages witch modules are allowed to contribute to the Repair Material, lower number means higher prio, all modules with the same number are allowed
-
-### Rarity Property
-  - [java](https://github.com/Truly-Modular/Modular-Item-API/blob/main/common/src/main/java/smartin/miapi/modules/properties/RarityProperty.java)
-  - Key: `rarity`
-  - This Property allows you to set custom rarities, by default "common","uncommon","rare","epic", they are white, yellow,aqua and light purple respectivly
-
-### Riptide Property
-  - [java](https://github.com/Truly-Modular/Modular-Item-API/blob/main/common/src/main/java/smartin/miapi/modules/properties/RiptideProperty.java)
-  - Key: `riptide`
-  - This Property manges Riptide behaviour, to enable Riptide also use "riptide" in the Ability Property
-  - for an example look at the [Trident Modules](https://github.com/Truly-Modular/Arsenal/blob/0b98028590df16236a3e497baaa68062572090aa/common/src/main/resources/data/miapi/modules/blade/blade_trident.json#L94)
-
-### Module Tag Property
-  - [java](https://github.com/Truly-Modular/Modular-Item-API/blob/main/common/src/main/java/smartin/miapi/modules/properties/TagProperty.java)
-  - Key: `tag`
-  - This Property is a List of String Tags. Its main use is to easily Identify groups of modules for synergies and other behaviour tweaks
-
-### Cryo Property 
-  - [java](https://github.com/Truly-Modular/Modular-Item-API/blob/main/common/src/main/java/smartin/miapi/modules/properties/CryoProperty.java)
-  - Key: `cryo`
-  - This Property is a [Double Property](https://github.com/Truly-Modular/Modular-Item-API/wiki/Property-List/#double-property)
-  - This Property applies Cryo on ArrowHit if it is on the arrow. The higher the value, the longer and higher the applied Cryo effect is.  
-For details check the Java implementation
-
-### Display Name Property 
-  - [java](https://github.com/Truly-Modular/Modular-Item-API/blob/main/common/src/main/java/smartin/miapi/modules/properties/DisplayNameProperty.java)
-  - Key: `displayName`
-  - This Property is a simple String containing the Language key for the Items Displayname
-
-### Durability Property 
-  - [java](https://github.com/Truly-Modular/Modular-Item-API/blob/main/common/src/main/java/smartin/miapi/modules/properties/DurabilityProperty.java)
-  - Key: `cryo`
-  - This Property is a [Double Property](https://github.com/Truly-Modular/Modular-Item-API/wiki/Property-List/#double-property)
-  - This Property determines the total Durability of the Item
-
-### Enchantments Property 
-  - [java](https://github.com/Truly-Modular/Modular-Item-API/blob/main/common/src/main/java/smartin/miapi/modules/properties/EnchantmentProperty.java)
-  - Key: `enchantments`
-  - This Property contains an allowList and denyList of Enchantments, check the Java Implementations or example Modules for details
-
-### ToolOrWeaponProperty Property
-  - [java](https://github.com/Truly-Modular/Modular-Item-API/blob/main/common/src/main/java/smartin/miapi/modules/properties/IsPiglinGold.java)
-  - Key: `isWeapon`
-  - This Property is a [Boolean Property](https://github.com/Truly-Modular/Modular-Item-API/wiki/Property-List/#boolean-property)
-  - If set to true the Item will behave more like a Weapon(loose 2 dura on blockbreak, one on hitting sth, if false the reverse is true)
-
 ### Mining Level Property
   - [java](https://github.com/Truly-Modular/Modular-Item-API/blob/main/common/src/main/java/smartin/miapi/modules/properties/MiningLevelProperty.java)
   - Key: `mining_level`
   - This Property manages the Mining level
   - it is a map `mining_level:{"axe":"[material.mining_level]"}`
+
 
 ### Module Stats Property
   - [java](https://github.com/Truly-Modular/Modular-Item-API/blob/main/common/src/main/java/smartin/miapi/modules/properties/ModuleStats.java)
@@ -373,11 +334,55 @@ For details check the Java implementation
   }
 ```
 
+### Module Tag Property
+  - [java](https://github.com/Truly-Modular/Modular-Item-API/blob/main/common/src/main/java/smartin/miapi/modules/properties/TagProperty.java)
+  - Key: `tag`
+  - This Property is a List of String Tags. Its main use is to easily Identify groups of modules for synergies and other behaviour tweaks
 
-### EquipmentSlot Property 
-  - [java](https://github.com/Truly-Modular/Modular-Item-API/blob/main/common/src/main/java/smartin/miapi/modules/properties/EquipmentSlotProperty.java)
-  - Key: `equipmentSlot`
-  - This Property allows for a String for the prefered equipment slot, this is a bit wonky due to minecrafts behaviour sometimes, it is recommnended to stick to the slots the Itemclass behind the Id is registered for.
+
+### Pillagers Guard Property
+  - [java](https://github.com/Truly-Modular/Modular-Item-API/blob/main/common/src/main/java/smartin/miapi/modules/properties/PillagesGuard.java)
+  - Key: `pillagerGuard`
+  - This Property is a [Double Property](https://github.com/Truly-Modular/Modular-Item-API/wiki/Property-List/_edit#double-property)
+  - this property decreases Damage from Pillagers and other Raid related Mobs
+
+### Priority Property
+  - [java](https://github.com/Truly-Modular/Modular-Item-API/blob/main/common/src/main/java/smartin/miapi/modules/properties/PillagesGuard.java)
+  - Key: `priority`
+  - This Property is a [Double Property](https://github.com/Truly-Modular/Modular-Item-API/wiki/Property-List/_edit#double-property)
+  - this property determins the Ordering in the GUI, lower Prio is sorted Higher
+
+### Rarity Property
+  - [java](https://github.com/Truly-Modular/Modular-Item-API/blob/main/common/src/main/java/smartin/miapi/modules/properties/RarityProperty.java)
+  - Key: `rarity`
+  - This Property allows you to set custom rarities, by default "common","uncommon","rare","epic", they are white, yellow,aqua and light purple respectivly
+
+### RepairPriority Property
+  - [java](https://github.com/Truly-Modular/Modular-Item-API/blob/main/common/src/main/java/smartin/miapi/modules/properties/RepairPriority.java)
+  - Key: `repairPriority`
+  - This Property is a [Double Property](https://github.com/Truly-Modular/Modular-Item-API/wiki/Property-List/_edit#double-property)
+  - this property manages witch modules are allowed to contribute to the Repair Material, lower number means higher prio, all modules with the same number are allowed
+
+### Riptide Property
+  - [java](https://github.com/Truly-Modular/Modular-Item-API/blob/main/common/src/main/java/smartin/miapi/modules/properties/RiptideProperty.java)
+  - Key: `riptide`
+  - This Property manges Riptide behaviour, to enable Riptide also use "riptide" in the Ability Property
+  - for an example look at the [Trident Modules](https://github.com/Truly-Modular/Arsenal/blob/0b98028590df16236a3e497baaa68062572090aa/common/src/main/resources/data/miapi/modules/blade/blade_trident.json#L94)
+
+### Snow Walk Property
+  - [java](https://github.com/Truly-Modular/Modular-Item-API/blob/main/common/src/main/java/smartin/miapi/modules/properties/CanWalkOnSnow.java)
+  - Key: `canWalkOnSnow`
+  - This Property is a [Boolean Property](https://github.com/Truly-Modular/Modular-Item-API/wiki/Property-List/#boolean-property)
+  - if set to true and on Boots the player can walk over powdered snow like if hes wearing leather boots
+
+### ToolOrWeaponProperty Property
+  - [java](https://github.com/Truly-Modular/Modular-Item-API/blob/main/common/src/main/java/smartin/miapi/modules/properties/IsPiglinGold.java)
+  - Key: `isWeapon`
+  - This Property is a [Boolean Property](https://github.com/Truly-Modular/Modular-Item-API/wiki/Property-List/#boolean-property)
+  - If set to true the Item will behave more like a Weapon(loose 2 dura on blockbreak, one on hitting sth, if false the reverse is true)
+
+
+## Compat Properties
 
 ### ApoliPower Property 
   - [java](https://github.com/Truly-Modular/Modular-Item-API/blob/main/common/src/main/java/smartin/miapi/modules/properties/compat/ApoliPowersProperty.java)
@@ -395,10 +400,4 @@ For details check the Java implementation
   }
 ```
 
-### Crafting Condition Property Property 
-  - [java](https://github.com/Truly-Modular/Modular-Item-API/blob/main/common/src/main/java/smartin/miapi/modules/properties/CraftingConditionProperty.java)
-  - Key: `crafting_condition`
-  - this property contains 3 Conditions:
-      * (_optional_ <default: none>) `visible`: ([Condition](https://github.com/Truly-Modular/Modular-Item-API/wiki/Json-Data-Types#conditions)) if this module should be showen in the Crafting UI
-      * (_optional_ <default: none>) `craftable`: ([Condition](https://github.com/Truly-Modular/Modular-Item-API/wiki/Json-Data-Types#conditions)) if this module should be clickAble in the Crafting UI
-      * (_optional_ <default: none>) `on_craft`: ([Condition](https://github.com/Truly-Modular/Modular-Item-API/wiki/Json-Data-Types#conditions)) if this module should be Craftable in the Crafting UI
+
