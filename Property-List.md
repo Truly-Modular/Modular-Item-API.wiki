@@ -299,7 +299,7 @@ For details check the Java implementation
   - [java](https://github.com/Truly-Modular/Modular-Item-API/blob/main/common/src/main/java/smartin/miapi/modules/properties/LeechingProperty.java)
   - Key: `leeching`
   - This Property is a [Double Property](https://github.com/Truly-Modular/Modular-Item-API/wiki/Property-List/_edit#double-property)
-  - this property currently passivly eats a players XP to repair itself
+  - this is a basic lifesteel property
 
 
 ### Luminous Learning Property
