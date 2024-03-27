@@ -135,7 +135,7 @@ Abilities control Right Click behaviour of an Item
   - [java](https://github.com/Truly-Modular/Modular-Item-API/blob/main/common/src/main/java/smartin/miapi/modules/properties/EnchantmentProperty.java)
   - Key: `enchantments`
   - This Property is a List of allowed or Forbidden Enchants
-  - Example `"crafting_enchants":"allowed:"["minecraft:sharpness","minecraft:protection"]`
+  - Example `"enchantments":"allowed:"["minecraft:sharpness","minecraft:protection"]`
   - Alows for `allowed` and `forbidden` respectively
   - This Property determines if an Enchantment can be put onto an Item
 
