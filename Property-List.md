@@ -81,6 +81,42 @@ Abilities control Right Click behaviour of an Item
   - This Property is a [complex Number](https://github.com/Truly-Modular/Modular-Item-API/wiki/Json-Data-Types#complex-numbers)
   - Its main use is for scaling the Block Ability
 
+### Edible Property
+  - [java](https://github.com/Truly-Modular/Modular-Item-API/blob/main/common/src/main/java/smartin/miapi/modules/properties/EdibleProperty.java)
+  - Key: `edible`
+  - This Property allows the modular item to be eaten. Make sure to add "eat" to the abilities property.
+  - It is a JSON object that can define the following:
+    * `hunger`: The amount of hunger to receive from consuming the item as a [complex number](https://github.com/Truly-Modular/Modular-Item-API/wiki/Json-Data-Types#complex-numbers)
+    * `saturation`: The amount of saturation to receive from consuming the item as a [complex number](https://github.com/Truly-Modular/Modular-Item-API/wiki/Json-Data-Types#complex-numbers)
+    * `eatingSpeed`: (optional) A multiplier for how fast the item should be eaten as a [complex number](https://github.com/Truly-Modular/Modular-Item-API/wiki/Json-Data-Types#complex-numbers)
+    * `alwaysEdible`: (optional) Whether the item is always edible(can be eaten at full hunger)
+    * `effects`: (optional) A list of status effects to receive from consuming the item - each entry in the list consists of the following keys:
+      * `effect`: The id of the status effect. F.E. "minecraft:resistance"
+      * `duration`: How long the potion effect lasts, in ticks
+      * `amplifier`: The amplifier of the potion effect(starting at 0)
+      * `ambient`: (optional) Whether the potion effect is ambient
+      * `showParticles`: (optional) Whether to show the potion effect's particles
+      * `showIcon`: (optional) Whether to show the potion effect's icon(?)
+  - Example:
+```
+  {
+    "abilities": ["eat"]
+    "edible": {
+      "hunger": 5,
+      "saturation": 3.8
+      "eatingSpeed": 0.5,
+      "alwaysEdible": true,
+      "effects": [
+        {
+          "effect": "minecraft:hunger",
+          "duration": 40,
+          "amplifier": 0
+        }
+      ]
+    }
+  }
+```
+
 
 # Projectile Related Property
 
