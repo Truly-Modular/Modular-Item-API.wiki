@@ -229,6 +229,21 @@ For details check the Java implementation
   - This Property is a [Double Property](https://github.com/Truly-Modular/Modular-Item-API/wiki/Property-List/#double-property)
   - This Property determines the total Durability of the Item
 
+### Emissive Property
+  - [java](https://github.com/Truly-Modular/Modular-Item-API/blob/main/common/src/main/java/smartin/miapi/modules/properties/EmissiveProperty.java)
+  - Key: `emissive`
+  - This Property determines the light than a module will render with. In Minecraft, the light an item renders with is determined by two values: sky and block light. Sky light is the amount of light the sky is shining on the item(0-15), and block light is the amount of light being shined by nearby light sources(a torch, for example).
+  - Set to "true" to always render this module/material with full light. Set as an object with "sky" and "block" keys to individually determine each light value. -1 will make that value have no effect and use the normal light instead.
+  - Example:
+```
+  {
+    "emissive": {
+      "sky": 15,
+      "block": -1
+    }
+  }
+```
+
 ### Equipmentslot Property
   - [java](https://github.com/Truly-Modular/Modular-Item-API/blob/main/common/src/main/java/smartin/miapi/modules/properties/ArmorPenProperty.java)
   - Key: `equipmentSlot`
@@ -380,21 +395,6 @@ For details check the Java implementation
   - Key: `isWeapon`
   - This Property is a [Boolean Property](https://github.com/Truly-Modular/Modular-Item-API/wiki/Property-List/#boolean-property)
   - If set to true the Item will behave more like a Weapon(loose 2 dura on blockbreak, one on hitting sth, if false the reverse is true)
-
-### Emissive Property
-  - [java](https://github.com/Truly-Modular/Modular-Item-API/blob/main/common/src/main/java/smartin/miapi/modules/properties/EmissiveProperty.java)
-  - Key: `emissive`
-  - This Property determines the light than a module will render with. In Minecraft, the light an item renders with is determined by two values: sky and block light. Sky light is the amount of light the sky is shining on the item(0-15), and block light is the amount of light being shined by nearby light sources(a torch, for example).
-  - Set to "true" to always render this module/material with full light. Set as an object with "sky" and "block" keys to individually determine each light value. -1 will make that value have no effect and use the normal light instead.
-  - Example:
-```
-  {
-    "emissive": {
-      "sky": 15,
-      "block": -1
-    }
-  }
-```
 
 
 # Compat Properties
