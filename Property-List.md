@@ -89,6 +89,7 @@ Abilities control Right Click behaviour of an Item
     * `hunger`: The amount of hunger to receive from consuming the item as a [complex number](https://github.com/Truly-Modular/Modular-Item-API/wiki/Json-Data-Types#complex-numbers)
     * `saturation`: The amount of saturation to receive from consuming the item as a [complex number](https://github.com/Truly-Modular/Modular-Item-API/wiki/Json-Data-Types#complex-numbers)
     * `eatingSpeed`: (optional) A multiplier for how fast the item should be eaten as a [complex number](https://github.com/Truly-Modular/Modular-Item-API/wiki/Json-Data-Types#complex-numbers)
+    * `durability`: (optional) defaults to 0 (if 0 the item will be consumed.) positive values detract durability on eat [complex number](https://github.com/Truly-Modular/Modular-Item-API/wiki/Json-Data-Types#complex-numbers)
     * `alwaysEdible`: (optional) Whether the item is always edible(can be eaten at full hunger)
     * `effects`: (optional) A list of status effects to receive from consuming the item - each entry in the list consists of the following keys:
       * `effect`: The id of the status effect. F.E. "minecraft:resistance"
@@ -100,11 +101,12 @@ Abilities control Right Click behaviour of an Item
   - Example:
 ```
   {
-    "abilities": ["eat"]
+    "abilities": ["eat"],
     "edible": {
       "hunger": 5,
-      "saturation": 3.8
+      "saturation": 3.8,
       "eatingSpeed": 0.5,
+      "durability": -5,
       "alwaysEdible": true,
       "effects": [
         {
