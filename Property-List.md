@@ -187,6 +187,7 @@ Abilities control Right Click behaviour of an Item
   - [java](https://github.com/Truly-Modular/Modular-Item-API/blob/main/common/src/main/java/smartin/miapi/modules/properties/EnchantmentTransformerProperty.java)
   - Key: `enchantment_transformerst`
   - This Property will adjust existing enchantments to your liking, if multiple transformers are applied on one item they will transform in order
+  - Unlike previous "fake_enchant" property this has no native gui represenation, we recommend the usage of the gui stat property
   - Example
 ```
 {  
