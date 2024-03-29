@@ -183,12 +183,26 @@ Abilities control Right Click behaviour of an Item
   - Example `"crafting_enchants":{"minecraft:sharpness":5,"minecraft:protection":3}`
   - Respects [This](https://github.com/Truly-Modular/Modular-Item-API/wiki/Property-List#allowed-enchants-property)
 
-### Fake Enchants Property 
-  - [java](https://github.com/Truly-Modular/Modular-Item-API/blob/main/common/src/main/java/smartin/miapi/modules/properties/FakeEnchantProperty.java)
-  - Key: `fake_enchant`
-  - This Property will try to fake the Enchantment onto the item, no Glint or Tooltip will be seen, but in the Crafter GUI u should be able to see the Enchantment and the Effect should be applied
-  - This Property is a Map of Enchantment Identifiers
-  - Example `"fake_enchant":{"minecraft:sharpness":5,"minecraft:protection":3}`
+## EnchantmentTransformer Property 
+  - [java](https://github.com/Truly-Modular/Modular-Item-API/blob/main/common/src/main/java/smartin/miapi/modules/properties/EnchantmentTransformerProperty.java)
+  - Key: `enchantment_transformerst`
+  - This Property will adjust existing enchantments to your liking, if multiple transformers are applied on one item they will transform in order
+  - Example `{
+    "enchantment_transformers": [
+        {
+            "enchantment": "minecraft:sharpness",
+            "level": "[old_level]+5"
+        },
+        {
+            "enchantment": "minecraft:efficiency",
+            "level": "[old_level]*2"
+        },
+        {
+            "enchantment": "minecraft:fire_aspect",
+            "level": "ceil([old_level]/3)"
+        }
+    ]
+}`
   - Respects [This](https://github.com/Truly-Modular/Modular-Item-API/wiki/Property-List#allowed-enchants-property)
 
 # Other Properties
