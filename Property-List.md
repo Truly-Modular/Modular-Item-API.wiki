@@ -183,26 +183,29 @@ Abilities control Right Click behaviour of an Item
   - Example `"crafting_enchants":{"minecraft:sharpness":5,"minecraft:protection":3}`
   - Respects [This](https://github.com/Truly-Modular/Modular-Item-API/wiki/Property-List#allowed-enchants-property)
 
-## EnchantmentTransformer Property 
+### EnchantmentTransformer Property 
   - [java](https://github.com/Truly-Modular/Modular-Item-API/blob/main/common/src/main/java/smartin/miapi/modules/properties/EnchantmentTransformerProperty.java)
   - Key: `enchantment_transformerst`
   - This Property will adjust existing enchantments to your liking, if multiple transformers are applied on one item they will transform in order
-  - Example `{
-    "enchantment_transformers": [
-        {
-            "enchantment": "minecraft:sharpness",
-            "level": "[old_level]+5"
-        },
-        {
-            "enchantment": "minecraft:efficiency",
-            "level": "[old_level]*2"
-        },
-        {
+  - Example
+```
+{  
+    "enchantment_transformers": [  
+        {  
+            "enchantment": "minecraft:sharpness",  
+            "level": "[old_level]+5"  
+        },  
+        {  
+            "enchantment": "minecraft:efficiency",  
+            "level": "[old_level]*2"  
+        },  
+        {  
             "enchantment": "minecraft:fire_aspect",
             "level": "ceil([old_level]/3)"
-        }
-    ]
-}`
+        }  
+    ]  
+}
+```
   - Respects [This](https://github.com/Truly-Modular/Modular-Item-API/wiki/Property-List#allowed-enchants-property)
 
 # Other Properties
@@ -462,7 +465,7 @@ For details check the Java implementation
       "isHidden" : false,
       "isNegative" : false
     }]
-  }
+}
 ```
 
 
