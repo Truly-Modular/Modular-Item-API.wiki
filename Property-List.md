@@ -1,4 +1,5 @@
 
+
 Default Property Types:
 # Property Types;
 ## Double Property
@@ -65,6 +66,32 @@ Default Property Types:
     },`
   - the JSON key allowedMaterials is a List of allowed material keys/material group names.
   - the Cost key is a number and describes how much of that material is needed.
+
+# Render/Model Related Properties
+
+### Model Property
+  - [java](https://github.com/Truly-Modular/Modular-Item-API/blob/main/common/src/main/java/smartin/miapi/modules/properties/render/ModelProperty.java)
+  - Key: `texture`
+  - This Property is a list of Models.
+  - Each Model is built with the following subproperties
+    - path : The Path to the Model.json
+    - transform : a Tranform (position, rotation and scale data of the model
+    - id : Optional - an ID to identify this model for other actions
+    - color_provider : allows for different Color Providers. They color the model. Allows for "material", "model", "potion" and "parent"
+    - trim_mode : Optional - Determins if Trims are applied to this item. allows for "armor_layer_one", "armor_layer_two", "item".
+    - entity_render : Optional, default false. If true the model will be rendered from both sides
+    - condition : Optional - defaults to 1. This is a complex number, if this is resolves 0 the model wont be rendered
+
+
+### Model Overly Property
+  - [java](https://github.com/Truly-Modular/Modular-Item-API/blob/main/common/src/main/java/smartin/miapi/modules/properties/render/OverlayModelProperty.java)
+  - Key: `overlay_texture_model`
+  - This Property is a list of Overlays Models.
+  - Each Model is built with the following subproperties
+    - texture : The Path to the texture to overlay to the model
+    - modelTargetType : the type of identification used to target models. This can target Models from all modules. allows for "id" and "path"
+    - modelTargetInfo : A Regex match for either id or path of the model
+    - colorProvider : allows for "this"(uses this material as a colorProvider) and "other" using the targets colorProvider. also allows for all other color_providers from the ModelProperty
 
 # Ability Properties
 Abilities control Right Click behaviour of an Item
