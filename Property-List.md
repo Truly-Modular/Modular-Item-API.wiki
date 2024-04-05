@@ -1,5 +1,4 @@
 
-
 Default Property Types:
 # Property Types;
 ## Double Property
@@ -74,11 +73,11 @@ Default Property Types:
   - Key: `texture`
   - This Property is a list of Models.
   - Each Model is built with the following subproperties
-    - path : The Path to the Model.json
+    - path : The Path to the Model.json this should be in miapi:, because the model needs to be already loaded and miapi loads all models in its directories
     - transform : a Tranform (position, rotation and scale data of the model
     - id : Optional - an ID to identify this model for other actions
     - color_provider : allows for different Color Providers. They color the model. Allows for "material", "model", "potion" and "parent"
-    - trim_mode : Optional - Determins if Trims are applied to this item. allows for "armor_layer_one", "armor_layer_two", "item".
+    - trim_mode : Optional - defaults to nono - Determines if Trims are applied to this item. allows for "armor_layer_one", "armor_layer_two", "item".
     - entity_render : Optional, default false. If true the model will be rendered from both sides
     - condition : Optional - defaults to 1. This is a complex number, if this is resolves 0 the model wont be rendered
 
