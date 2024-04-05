@@ -1,7 +1,8 @@
 # Attributes
-Miapi Implements a couple of custom attributes:
+Miapi Implements a couple of custom attributes.
+Most of them will only work in relation to Modular Items, so using them outside of Modular Items is not recommended.
 
-##Melee/basic Attributes
+## Melee/basic Attributes
 
 ### Range/Reach attributes
  - `miapi:generic.reach` and `miapi:generic.attack_range` exist as cross loader range and reach attributes. these attributes dont actually exist, but will be either resolved to `forge:block_reach` or `reach-entity-attributes:reach` for fabric
