@@ -27,7 +27,7 @@ Miapi Implements a couple of custom attributes:
 ### Critical Damage attribute
  - `miapi:generic.crit_damage` This Attributes incrases Critical Hit Damage. +2 will increase the Damage by 2, +100% will move the the Damage on Criticals from 150% to 250%.
 
-### Critical Cahnce attribute
+### Critical Chance attribute
  - `miapi:generic.crit_chance` This attribute sets the chance for a Random Critical hit.
 
 
