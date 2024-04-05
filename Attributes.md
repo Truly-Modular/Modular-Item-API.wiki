@@ -1,6 +1,6 @@
 # Attributes
 Miapi Implements a couple of custom attributes.
-Most of them will only work in relation to Modular Items, so using them outside of Modular Items is not recommended.
+Some of them will only work on Modular Items, so using them outside of Modular Items is not recommended.
 
 # Melee/basic Attributes
 
@@ -9,6 +9,7 @@ Most of them will only work in relation to Modular Items, so using them outside 
 
 ### Mining Speed Attributes
  - `miapi:generic.mining_speed.pickaxe`, `miapi:generic.mining_speed.axe`, `miapi:generic.mining_speed.shovel`, `miapi:generic.mining_speed.hoe` exist to easier adjust the miningspeed of modular items. This might be reworked later into Double Properties
+ - Only works on Modular Items
 
 ### Backstab attribute
  - `miapi:generic.back_stab` This attributes increases Damage on Backstab of Melee Attacks. +2 Will increase the damage by 2, +100% will double the Damage dealt
@@ -36,21 +37,27 @@ Most of them will only work in relation to Modular Items, so using them outside 
 ### Bow Draw Time attribute
  - `miapi:generic.bow_draw_time` controls the Bow Draw time, is in Ticks
  - works on Bows/Crossbows
+ - Only works on Modular Items
 ### Projectile Damage attribute
  - `miapi:generic.projectile_damage` controls the base Damage of Projectiles, most projectiles also use their current speed in total Damage calculation 
  - Works on Projectiles
+ - Only works on Modular Items
 ### Projectile Speed attribute
  - `miapi:generic.projectile_speed` controls the Projectiles Speed. 
  - Works on Bows/Crossbows and Projectiles
+ - Only works on Modular Items
 ### Projectile Accuracy attribute
  - `miapi:generic.projectile_accuracy` controls the Accuracy of the Projectile
  - Works on Bows/Crossbows and Projectiles
+ - Only works on Modular Items
 ### Projectile Piercing attribute
  - `miapi:generic.projectile_piercing` allos Projectiles to pierce one entity like the Piercing Enchantmant
  - Works on Projectiles
+ - Only works on Modular Items
 ### Critical Multiplier attribute
  - `miapi:generic.projectile_crit_multiplier` by default arrows do 1.5x damage when Critical. Arrows are critical if the Bow was fully drawn or shot by Crossbow.
  - Works on Projectiles
+ - Only works on Modular Items
 
 # Armor Attribtues
 
