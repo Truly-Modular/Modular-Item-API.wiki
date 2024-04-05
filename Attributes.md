@@ -2,7 +2,7 @@
 Miapi Implements a couple of custom attributes.
 Most of them will only work in relation to Modular Items, so using them outside of Modular Items is not recommended.
 
-## Melee/basic Attributes
+# Melee/basic Attributes
 
 ### Range/Reach attributes
  - `miapi:generic.reach` and `miapi:generic.attack_range` exist as cross loader range and reach attributes. these attributes dont actually exist, but will be either resolved to `forge:block_reach` or `reach-entity-attributes:reach` for fabric
@@ -32,7 +32,7 @@ Most of them will only work in relation to Modular Items, so using them outside 
  - `miapi:generic.crit_chance` This attribute sets the chance for a Random Critical hit.
 
 
-## Projectile Attributes
+# Projectile Attributes
 ### Bow Draw Time attribute
  - `miapi:generic.bow_draw_time` controls the Bow Draw time, is in Ticks
  - works on Bows/Crossbows
@@ -52,7 +52,7 @@ Most of them will only work in relation to Modular Items, so using them outside 
  - `miapi:generic.projectile_crit_multiplier` by default arrows do 1.5x damage when Critical. Arrows are critical if the Bow was fully drawn or shot by Crossbow.
  - Works on Projectiles
 
-## Armor Attribtues
+# Armor Attribtues
 
 ### Ressistance attribute
  - `miapi:generic.resistance` the value of this attribute is % of blank damage removed. so a value of 80 will result in a 80% damage reduction.
