@@ -90,7 +90,9 @@ Default Property Types:
     - texture : The Path to the texture to overlay to the model
     - modelTargetType : the type of identification used to target models. This can target Models from all modules. allows for "id" and "path"
     - modelTargetInfo : A Regex match for either id or path of the model
-    - colorProvider : allows for "this"(uses this material as a colorProvider) and "other" using the targets colorProvider. also allows for all other color_providers from the ModelProperty
+    - colorProvider : allows for "this"(uses this material as a colorProvider) and "other" using the targets colorProvider. also allows for all other 
+color_providers from the ModelProperty
+    - priority : A way to order overlays, lower ones are applied first
 
 # Ability Properties
 Abilities control Right Click behaviour of an Item
