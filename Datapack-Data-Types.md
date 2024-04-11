@@ -1,5 +1,5 @@
 ## Modules
-- a seperete Json found in miapi/modules
+- a seperate Json found in miapi/modules
 - The API does not include any pre-built modules.
 - Modules are not included within the API itself, but instead are outsourced to the addons to add.
 - Modules need to be added to data/miapi/modules/anyPathOrNameFromHere.json
