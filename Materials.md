@@ -38,12 +38,11 @@ This is a Map where brigthness values of the raw texture are mapped to direct co
 ### `image_generated`
 This requires the json to mention a texture and this texture will be used to generate a palette similar to how generated Materials work.
 ```json
-    "color_palette": {
-        "type": "image_generated",
-        "atlas": "block",
-        "texture": "minecraft:block/dirt"
-    }
-
+"color_palette": {
+    "type": "image_generated",
+    "atlas": "block",
+    "texture": "minecraft:block/dirt"
+}
 ```
 ### `overlay_texture`
 This overlays a Texture over the existing Model, allowing for cooler looking custom motives. Well repeating texures are recommended. [Example](https://github.com/Truly-Modular/Modular-Item-API/blob/main/common/src/main/resources/data/miapi/materials/stone/sculk.json#L17)
