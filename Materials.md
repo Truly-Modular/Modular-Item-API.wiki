@@ -51,35 +51,33 @@ This overlays a Texture over the existing Model, allowing for cooler looking cus
 ### `layered_mask`
 This mask between two other Color Palettes via a Texture. Example:
 ```json
-    "layered_mask": {
-        "type": "image_generated",
-        "base": {
-            "type": "grayscale_map",
-            "colors": {
-                "24": "2D0500",
-                "68": "4A0800",
-                "107": "720C00",
-                "150": "720C00",
-                "190": "BB2008",
-                "255": "E32008"
-            }
-        },
-        "layer": {
-            "type": "grayscale_map",
-            "colors": {
-                "24": "002d00",
-                "68": "005300",
-                "107": "007b18",
-                "150": "009529",
-                "190": "00aa2c",
-                "216": "17dd62",
-                "255": "41f384"
-            }
-        },
-        "mask": {
-            "type": "texture",
-            "atlas": "block",
-            "texture": "minecraft:block/water_still"
+    "type": "layered_mask",
+    "base": {
+        "type": "grayscale_map",
+        "colors": {
+            "24": "2D0500",
+            "68": "4A0800",
+            "107": "720C00",
+            "150": "720C00",
+            "190": "BB2008",
+            "255": "E32008"
         }
+    },
+    "layer": {
+        "type": "grayscale_map",
+        "colors": {
+            "24": "002d00",
+            "68": "005300",
+            "107": "007b18",
+            "150": "009529",
+            "190": "00aa2c",
+            "216": "17dd62",
+            "255": "41f384"
+        }
+    },
+    "mask": {
+        "type": "texture",
+        "atlas": "block",
+        "texture": "minecraft:block/water_still"
     }
 ```
