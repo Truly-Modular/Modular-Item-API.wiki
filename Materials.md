@@ -38,10 +38,11 @@ This is a Map where brigthness values of the raw texture are mapped to direct co
 ### `image_generated`
 This requires the json to mention a texture and this texture will be used to generate a palette similar to how generated Materials work.
 ```json
-{
-	"atlas":"block"
-	"texture":"minecraft:dirt"
-}
+    "color_palette": {
+        "type": "image_generated",
+        "atlas": "block",
+        "texture": "minecraft:block/dirt"
+    }
 
 ```
 ### `overlay_texture`
