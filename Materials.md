@@ -51,6 +51,7 @@ This overlays a Texture over the existing Model, allowing for cooler looking cus
 ### `layered_mask`
 This mask between two other Color Palettes via a Texture. Example:
 ```json
+"color_palette": {
     "type": "layered_mask",
     "base": {
         "type": "grayscale_map",
@@ -80,4 +81,5 @@ This mask between two other Color Palettes via a Texture. Example:
         "atlas": "block",
         "texture": "minecraft:block/water_still"
     }
+}
 ```
