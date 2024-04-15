@@ -60,7 +60,7 @@ This will apply to ALL modules.
 }
 ```
 ### `material`
-This allows you to apply additional porperties under certain conditions. Visit Materialbased Properties first and only if Material Properties dont fit your usecase use this.
+This allows you to apply additional porperties under certain conditions. Visit Materialbased Properties first and only if [Material Properties](https://github.com/Truly-Modular/Modular-Item-API/wiki/Materials#properties) dont fit your usecase use this.
 ``` json  
 {
     "type": "material",
