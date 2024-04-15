@@ -45,7 +45,7 @@ This applies to modules based on a module tag. This is not a Item Tag. for more 
     }
 }
 ```
-## `all`
+### `all`
 This will apply to ALL modules.
 ``` json  
 {
