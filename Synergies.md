@@ -1,5 +1,6 @@
 # Synergies
 Synergies are a system to allow the dynamic addition/changes of properties under certain conditions.
+They are seperate json located in miapi:synergies/unique-path-and-name
 
 # Types
 ### **None**
