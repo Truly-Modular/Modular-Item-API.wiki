@@ -75,9 +75,10 @@ This allows you to apply additional porperties under certain conditions. Visit M
 }
 ```
 # Inner data
-The inner data is always behind a key, the innder json.
+The inner data is always behind a key, the inner json.
 ### `condition`
-This Requires a [Condition Object](https://github.com/Truly-Modular/Modular-Item-API/wiki/Json-Data-Types#conditions) under the key "condition"
+This is Required!  
+This is a [Condition Object](https://github.com/Truly-Modular/Modular-Item-API/wiki/Json-Data-Types#conditions) under the key "condition"
 ### `replace`
 This is a property map that will remove the existing property data of the module in question and fully replace it with this. Use this with caution
 ### `merge`
