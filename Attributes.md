@@ -22,6 +22,7 @@ Some of them will only work on Modular Items, so using them outside of Modular I
 
 ### Item Use Speed attribute
  - `miapi:generic.player_item_use_speed` This Attributes controls how fast the Player is moving while using an Item(right clicking)
+ - this will be reworked soon! dont use this at the moment
 
 ### Magic Damage attribute
  - `miapi:generic.magic_damage` This Attributes deals additional magic Damage on hit.
