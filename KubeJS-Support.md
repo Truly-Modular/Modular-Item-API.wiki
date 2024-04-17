@@ -14,7 +14,7 @@ As of version 1.1.17, MIAPI adds very basic modular item types to be used in Kub
 - `miapi_modular_sword`
 
 The options above should be pretty self-explanatory. They all implement special behavior respective to their names. Use the one that fits best for your needs(which, again, will most likely be the first).
-You can create an item with these types like you would any other KubeJS item. Simply use the item registration event in a startup script and specify one of these option's as the items second type:
+You can create an item with these types like you would any other KubeJS item. Simply use the item registration event in a startup script and specify one of these option's as the item’s type:
 ```js
 StartupEvents.registry('item', e => {
   // You can specify item type as 2nd argument in create()
