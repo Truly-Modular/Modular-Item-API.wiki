@@ -12,6 +12,7 @@ As of version 1.1.17, MIAPI adds very basic modular item types to be used in Kub
 - `miapi_modular_pickaxe`
 - `miapi_modular_shovel`
 - `miapi_modular_sword`
+
 The options above should be pretty self-explanatory. They all implement special behavior respective to their names. Use the one that fits best for your needs(which, again, will most likely be the first).
 You can create an item with these types like you would any other KubeJS item. Simply use the item registration event in a startup script and specify one of these option's as the items second type:
 ```js
