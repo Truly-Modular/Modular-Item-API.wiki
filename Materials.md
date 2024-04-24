@@ -18,7 +18,7 @@ Module stats is a weird subcategory.
 Any open key can be used to define a Modulestat, such as ` hardness` or ` mining level` , for [Example](https://github.com/Truly-Modular/Modular-Item-API/blob/main/common/src/main/resources/data/miapi/materials/glass/black_glass.json#L4) these can be dynamicly called from by calling [material.hardness] in a complex double as reference.
 
 ### `groups`
-a list of group keys. by default `stone` `wood` `metal` `glass` `fabric` `crystal` `gemstone` `flint` `rod` `fletching` `smithing` are used
+a list of group keys. by default `stone` `wood` `metal` `bone` `glass` `fabric` `crystal` `gemstone` `flint` `rod` `fletching` `smithing` are used
 ### `items`
 A List of Items to create the Material, can either be "item", "tag" or "ingredient". requires also a "value" to define the value in relation to the cost of the modules.
 ### `properties`
