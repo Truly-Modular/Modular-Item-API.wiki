@@ -173,6 +173,17 @@ Example:
 }
 
 ```   
+### material  count
+This Condition tests if the current iteme has a certain amount of modules with a certain material
+Example:   
+```json
+{
+	"type": "material_count",
+	"material": "iron",
+        "count":5
+}
+
+```  
 ### tag  
 This Condition tests if the current module has a certain tag, module-tags are used to simply identify groups of related modules like blades or handles  
 Example: 
