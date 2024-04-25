@@ -1,3 +1,7 @@
+All jsons for miapi can have the field 
+`load_condition` to prevent their loading. this condition is evaluated on reload on the server.
+see [Conditions](https://github.com/Truly-Modular/Modular-Item-API/wiki/Json-Data-Types#conditions) for more details
+
 ## Modules
 - a seperate Json found in miapi/modules
 - The API does not include any pre-built modules.
