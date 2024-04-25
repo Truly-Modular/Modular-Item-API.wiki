@@ -197,6 +197,19 @@ Example:
 
 
 ```
+
+### Item in Inventory 
+This Condition tests if the current assosiated Player has a amount of items of that type in their inventory
+Example:  
+```json
+{
+	"type": "item_in_inventory",
+	"item": "minecraft:dirt",
+        "count": 5
+}
+
+
+```
 ### mod_loaded
 This Condition tests another mod is loaded. this is usually used as a loadCondition for optional jsons  
 as mod the mod ID of the other mod is used  
