@@ -16,12 +16,12 @@ They need to register like seen in the [RegistryInventory](https://github.com/Tr
 <details>  
   
 ## Resolvers:  
-### Collect  
+### `collect`  
   - allows for subvarients of "add","max","min","average"
   - the variant can all be followed by any other resolver
   - Example [collect.max.material.durability]
 
-### Module
+### `module`
   - "[module.someStat]"
   - reference a defined stat in a module
 
@@ -29,9 +29,12 @@ They need to register like seen in the [RegistryInventory](https://github.com/Tr
   - "[module-material.durability]" "[material-module.durability]"
   - this will try to first use the first option, and if no specific stat was set will fallback to the second 
 
-### Count
+### `count`
   - "[count.module]" -> total number of modules on the item
   - "[count.submodules]" -> total number of submodules on the item
+  - "[count.unique_materials]" -> total number of different materials used on the item
+  - "[count.root_material_matches]" -> total number of material used on the whole item matching the current first module with a material
+  - "[count.material_matches]" -> total number of material used on the whole item matching the current modules material
 </details>
 
 ## Conditions  
