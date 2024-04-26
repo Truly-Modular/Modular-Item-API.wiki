@@ -11,30 +11,36 @@ They need to register like seen in the [RegistryInventory](https://github.com/Tr
 
 ## Complex Numbers 
  - complex numbers allow for resolving of complex math equations like sin or log
- - allows for referncing of material related stats via [material.JSONKEY]
+ - allows for referncing of material related stats via `[material.JSONKEY]`
 
 <details>  
   
 ## Resolvers:  
 ### `collect`  
-  - allows for subvarients of "add","max","min","average"
+  - allows for subvarients of `add`,`max`,`min`,`average`
   - the variant can all be followed by any other resolver
   - Example [collect.max.material.durability]
 
+### `material`
+  - "[material.someStat]"
+  - reference a defined stat in a material, if a stat is not defined defaults to 0
+  - you can see [Materials](https://github.com/Truly-Modular/Modular-Item-API/wiki/Materials#module-stats) for more info
+
 ### `module`
   - "[module.someStat]"
-  - reference a defined stat in a module
+  - reference a defined stat in a module, if a stat is not defined defaults to 0
+  - module stats are defined via [ModuleStatsProperty](https://github.com/Truly-Modular/Modular-Item-API/wiki/Property-List#module-stats-property)
 
 ###  `module-material` / `material-module`
-  - "[module-material.durability]" "[material-module.durability]"
+  - `[module-material.durability]` `[material-module.durability]`
   - this will try to first use the first option, and if no specific stat was set will fallback to the second 
 
 ### `count`
-  - "[count.module]" -> total number of modules on the item
-  - "[count.submodules]" -> total number of submodules on the item
-  - "[count.unique_materials]" -> total number of different materials used on the item
-  - "[count.root_material_matches]" -> total number of material used on the whole item matching the current first module with a material
-  - "[count.material_matches]" -> total number of material used on the whole item matching the current modules material
+  - `[count.module]` -> total number of modules on the item
+  - `[count.submodules]` -> total number of submodules on the item
+  - `[count.unique_materials]` -> total number of different materials used on the item
+  - `[count.root_material_matches]` -> total number of material used on the whole item matching the current first module with a material
+  - `[count.material_matches]` -> total number of material used on the whole item matching the current modules material
 </details>
 
 ## Conditions  
