@@ -25,7 +25,7 @@ They need to register like seen in the [RegistryInventory](https://github.com/Tr
   - "[module.someStat]"
   - reference a defined stat in a module
 
-### Material-Module / Module-Material
+###  `module-material` / `material-module`
   - "[module-material.durability]" "[material-module.durability]"
   - this will try to first use the first option, and if no specific stat was set will fallback to the second 
 
