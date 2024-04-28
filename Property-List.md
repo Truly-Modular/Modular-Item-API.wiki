@@ -487,7 +487,7 @@ For details check the Java implementation
   - [java](https://github.com/Truly-Modular/Modular-Item-API/blob/main/common/src/main/java/smartin/miapi/modules/properties/compat/ApoliPowersProperty.java)
   - Key: `apoli_powers`
   - This Property allows for a list of apoli Powers.
-  - Uses [This](https://origins.readthedocs.io/en/1.8.1/misc/item_modifiers/apoli/add_power/) system to decode
+  - Uses [Apolis itemModifiers](https://origins.readthedocs.io/en/1.8.1/misc/item_modifiers/apoli/add_power/) system to decode without the need to define a function
   - Example:
 ```
 {
