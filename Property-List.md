@@ -73,7 +73,7 @@ Default Property Types:
   - Key: `texture`
   - This Property is a list of Models.
   - Each Model is built with the following subproperties
-    - path : The Path to the Model.json this should be in miapi:, because the model needs to be already loaded and miapi loads all models in its directories. This can be any [Java Block/Item Model}(https://web.blockbench.net/)
+    - path : The Path to the Model.json this should be in miapi:, because the model needs to be already loaded and miapi loads all models in its directories. This can be any [Java Block/Item Model](https://web.blockbench.net/)
     - transform : a Tranform (position, rotation and scale data of the model
     - id : Optional - an ID to identify this model for other actions
     - color_provider : allows for different Color Providers. They color the model. Allows for "material", "model", "potion" and "parent"
