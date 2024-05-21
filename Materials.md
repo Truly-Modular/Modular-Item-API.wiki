@@ -82,3 +82,15 @@ This mask between two other Color Palettes via a Texture. Example:
     }
 }
 ```
+  
+  
+  
+# NBT Materials
+NBT Materials are Materials that are only defined by a single NBT tag.  
+You need to put it under the nbt-tag "miapi_material".   
+A Valid Parent needs to be defined to extract the stats from. 
+Another optional property "cost" exists to set the value of the Item in the Modular Workbench
+All the other Json material properties can be used.  
+
+Example command:
+`/give @p dirt{miapi_material:{parent:gold,flexibility:20,cost:4}} 64`
