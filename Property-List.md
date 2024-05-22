@@ -271,24 +271,6 @@ Abilities control Right Click behaviour of an Item
       * (_optional_ <default: none>) `craftable`: ([Condition](https://github.com/Truly-Modular/Modular-Item-API/wiki/Json-Data-Types#conditions)) if this module should be clickAble in the Crafting UI
       * (_optional_ <default: none>) `on_craft`: ([Condition](https://github.com/Truly-Modular/Modular-Item-API/wiki/Json-Data-Types#conditions)) if this module should be Craftable in the Crafting UI
 
-### Fake Item Tag
-  - [java](https://github.com/Truly-Modular/Modular-Item-API/blob/main/common/src/main/java/smartin/miapi/modules/properties/FakeItemTagProperty.java)
-  - Key: `fake_item_tag`
-  - This Property is a List if Tag Identifiers
-  - It tries to fake the Item tag onto the Item. This might cause issues with certain tags or mods and might not be detected Correctly
- 
-### FireProof Property 
-  - [java](https://github.com/Truly-Modular/Modular-Item-API/blob/main/common/src/main/java/smartin/miapi/modules/properties/FireProof.java)
-  - Key: `fireProof`
-  - This Property is a [Boolean Property](https://github.com/Truly-Modular/Modular-Item-API/wiki/Property-List/#boolean-property)
-  - if set to true items wont burn and behave like Netherite Items
-
-### Food Exhaustion
-  - [java](https://github.com/Truly-Modular/Modular-Item-API/blob/main/common/src/main/java/smartin/miapi/modules/properties/ExhaustionProperty.java)
-  - Key: `food_exhaustion`
-  - This Property is a [Double Property](https://github.com/Truly-Modular/Modular-Item-API/wiki/Property-List/_edit#double-property)
-  - this property introduces a passive Food Drain onto the Player if a Item with this is worn
-
 ### Channeling Property 
   - [java](https://github.com/Truly-Modular/Modular-Item-API/blob/main/common/src/main/java/smartin/miapi/modules/properties/ChannelingProperty.java)
   - Key: `channeling`
@@ -335,6 +317,25 @@ For details check the Java implementation
   - Example: `"equipmentSlot":"helmet"`
   - This Property should make the Item Equipable on the Equipment Slot. Its heavily recommneded to use an ItemId that is allowed on that slot as well
 
+
+### Fake Item Tag
+  - [java](https://github.com/Truly-Modular/Modular-Item-API/blob/main/common/src/main/java/smartin/miapi/modules/properties/FakeItemTagProperty.java)
+  - Key: `fake_item_tag`
+  - This Property is a List if Tag Identifiers
+  - It tries to fake the Item tag onto the Item. This might cause issues with certain tags or mods and might not be detected Correctly
+ 
+### FireProof Property 
+  - [java](https://github.com/Truly-Modular/Modular-Item-API/blob/main/common/src/main/java/smartin/miapi/modules/properties/FireProof.java)
+  - Key: `fireProof`
+  - This Property is a [Boolean Property](https://github.com/Truly-Modular/Modular-Item-API/wiki/Property-List/#boolean-property)
+  - if set to true items wont burn and behave like Netherite Items
+
+### Food Exhaustion
+  - [java](https://github.com/Truly-Modular/Modular-Item-API/blob/main/common/src/main/java/smartin/miapi/modules/properties/ExhaustionProperty.java)
+  - Key: `food_exhaustion`
+  - This Property is a [Double Property](https://github.com/Truly-Modular/Modular-Item-API/wiki/Property-List/_edit#double-property)
+  - this property introduces a passive Food Drain onto the Player if a Item with this is worn
+
 ### Fortune Property
   - [java](https://github.com/Truly-Modular/Modular-Item-API/blob/main/common/src/main/java/smartin/miapi/modules/properties/FortuneProperty.java)
   - Key: `fortune`
@@ -346,6 +347,30 @@ For details check the Java implementation
   - Key: `fracturing`
   - This Property is a [Double Property](https://github.com/Truly-Modular/Modular-Item-API/wiki/Property-List/_edit#double-property)
   - this property increases Damage the lower Durability is
+
+### Gui Stat Property
+  - [java](https://github.com/Truly-Modular/Modular-Item-API/blob/main/common/src/main/java/smartin/miapi/modules/properties/GuiStatProperty.java)
+  - Key: `gui_stat`
+  - This Property is a map of numbers to additionally display in the gui.
+  - if two modules share the same key their numbers can be compared with each other
+  - Example:
+```
+{
+    "gui_stat": {
+        "ht_treechop_gui": {
+            "value": "ceil( min(200,(([material.mining_level] + [material.hardness] / 10 ) ^ 3 + 2))-0.5)",
+            "min": 0,
+            "max": 20,
+            "header": {
+                "translate": "miapi.arsenal.tree_mining"
+            },
+            "description": {
+                "translate": "miapi.arsenal.tree_mining.description"
+            }
+        }
+    }
+}
+```
   
 ### Health Percentage Damage Property
   - [java](https://github.com/Truly-Modular/Modular-Item-API/blob/main/common/src/main/java/smartin/miapi/modules/properties/HealthPercentDamage.java)
