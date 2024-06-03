@@ -44,6 +44,14 @@ This requires the json to mention a texture and this texture will be used to gen
     "texture": "minecraft:block/dirt"
 }
 ```
+### `image_generated_item`
+This requires the json to mention a valid ItemId. This might be easier to use than the option above
+```json
+"color_palette": {
+    "type": "image_generated_item",
+    "item": "minecraft:dirt"
+}
+```
 ### `overlay_texture`
 This overlays a Texture over the existing Model, allowing for cooler looking custom motives. Well repeating texures are recommended. [Example](https://github.com/Truly-Modular/Modular-Item-API/blob/main/common/src/main/resources/data/miapi/materials/stone/sculk.json#L17)
 
