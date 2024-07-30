@@ -23,7 +23,7 @@ a list of group keys. by default `stone` `wood` `metal` `bone` `glass` `fabric` 
 A List of Items to create the Material, can either be "item", "tag" or "ingredient". requires also a "value" to define the value in relation to the cost of the modules.
 ### `properties`
 This is a complex field . It has subfield sorted by key. Those keys can be referenced by Modules to search for Material Properties. Default keys include `default`  
-`handheld` `tool` `tool` `blade`  `head`  `axe` `pickaxe` `hammer` `hoe` `shovel`
+`handheld` `tool` `blade`  `head`  `axe` `pickaxe` `hammer` `hoe` `shovel`
 `armor` `helmet` `chest` `pants` `boots`
 
 After the respective key a property map can be added to apply additional properties if this material is used on a matching Module.
