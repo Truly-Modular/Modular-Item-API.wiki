@@ -14,17 +14,17 @@ see [Conditions](https://github.com/Truly-Modular/Modular-Item-API/wiki/Json-Dat
 ## Synergies
 - a seperate JSON found in miapi/synergies
 - used to augment modules under certain conditions
-- Examples of synergies can be found [here](https://github.com/Truly-Modular/Arsenal/tree/master/common/src/main/resources/data/miapi/synergies).
+- Examples of synergies can be found [here](https://github.com/Truly-Modular/Arsenal/tree/master/arsenal-common/src/main/resources/data/miapi/synergies).
 
 ## Modular Converters
 - a seperate JSON found in miapi/modular_converter
 - used to convert other items into modular Items
-- Examples of Modular Converters can be found [here](https://github.com/Truly-Modular/Arsenal/tree/master/common/src/main/resources/data/miapi/modular_converter).
+- Examples of Modular Converters can be found [here](https://github.com/Truly-Modular/Arsenal/tree/master/arsenal-common/src/main/resources/data/miapi/modular_converter).
 
 ## Create Options
 - a seperate JSON found in miapi/create_options
 - Gives create options on the Plus button in the GUI
-- Examples of Create Options can be found [here](https://github.com/Truly-Modular/Arsenal/tree/master/common/src/main/resources/data/miapi/create_options).
+- Examples of Create Options can be found [here](https://github.com/Truly-Modular/Arsenal/tree/master/arsenal-common/src/main/resources/data/miapi/create_options).
 
 ## Materials
 - a seperate JSON found in miapi/materials
