@@ -6,6 +6,8 @@ Welcome to the Modular-Item-API wiki! This wiki aims to provide documentation an
 All of the data for truly modular has to be stored in data/miapi
 for more info about the types you can visit [this page](https://github.com/Truly-Modular/Modular-Item-API/wiki/Json-Data-Types)
 
+ # [The 1.21 moved over here](https://discord.com/channels/1089780452501499957/1130190683647516782/1413292282525909035)
+
 ## Java
 latest version can be checked via the [releases](https://github.com/Truly-Modular/Modular-Item-API/releases)
 We recommend the usage of any Architectury Template, depending on Architectury is also recommended since Truly Modular already depends on it the miapi_version needed is the same as the github release tag. 
