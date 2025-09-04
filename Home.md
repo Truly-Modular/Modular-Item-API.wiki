@@ -4,7 +4,7 @@ Welcome to the Modular-Item-API wiki! This wiki aims to provide documentation an
 
 ## Datapack
 All of the data for truly modular has to be stored in data/miapi
-for more info about the types you can visit [this page](https://github.com/Truly-Modular/Modular-Item-API/wiki/Json-Data-Types)
+for more info about the types you can visit [this page](https://truly-modular.github.io/Modular-Item-API/?branch=release%2F1.21-mojmaps&page=home)
 
  # [The 1.21 moved over here](https://discord.com/channels/1089780452501499957/1130190683647516782/1413292282525909035)
 
