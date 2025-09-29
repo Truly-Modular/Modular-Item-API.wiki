@@ -97,6 +97,37 @@ color_providers from the ModelProperty
 # Ability Properties
 Abilities control Right Click behaviour of an Item
 
+### Command Ability
+ - executes command
+```json
+    "ability_context": {
+        "command": {
+            "command": [
+                "say You used the command ability!",
+                "effect give @p minecraft:strength 10 1"
+            ],
+            "asPlayer": true,
+            "atPlayer": true,
+            "minHold": 30,
+            "cooldown": 60,
+            "userAnim": "BOW"
+        }
+    }
+```
+Allowed User Anims are:
+```
+    NONE
+    EAT
+    DRINK
+    BLOCK
+    BOW
+    SPEAR
+    CROSSBOW
+    SPYGLASS
+    TOOT_HORN
+    BRUSH
+```
+
 ### Ability Property 
   - [java](https://github.com/Truly-Modular/Modular-Item-API/blob/main/common/src/main/java/smartin/miapi/modules/properties/AbilityProperty.java)
   - Key: `abilities`
