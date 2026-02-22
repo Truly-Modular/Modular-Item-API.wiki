@@ -24,7 +24,7 @@ A List of Items to create the Material, can either be "item", "tag" or "ingredie
 ### `properties`
 This is a complex field . It has subfield sorted by key. Those keys can be referenced by Modules to search for Material Properties. Default keys include `default`  
 `handheld` `tool` `blade`  `head`  `axe` `pickaxe` `hammer` `hoe` `shovel`
-`armor` `helmet` `chest` `pants` `boots`
+`armor` `helmet` `chest` `pants` `boot`
 
 After the respective key a property map can be added to apply additional properties if this material is used on a matching Module.
 
